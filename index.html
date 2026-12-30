@@ -1,0 +1,2796 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Furniture — Luxury Chess Sets &amp; Boards (@modern_furniture888)</title>
+
+  <!-- Google Fonts: Playfair Display & Inter + Noto Sans Khmer -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Safe Tailwind CDN Configuration -->
+  <script>
+    window.applyTailwindConfig = function () {
+      if (typeof tailwind !== 'undefined') {
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                obsidian: '#09090B',
+                card: '#121216',
+                cardHover: '#1A1A21',
+                gold: '#C9A84C',
+                goldLight: '#E5C97B',
+                goldDark: '#9A7B2C',
+                ivory: '#F5F5F0',
+                muted: '#A1A1AA',
+              },
+              fontFamily: {
+                serif: ['"Playfair Display"', '"Noto Sans Khmer"', 'Georgia', 'serif'],
+                sans: ['"Inter"', '"Noto Sans Khmer"', 'system-ui', 'sans-serif'],
+              },
+            },
+          },
+        };
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com" onload="window.applyTailwindConfig()"></script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #09090B;
+      color: #F5F5F0;
+      font-family: 'Inter', 'Noto Sans Khmer', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Geometric Gold Chessboard Grid Background */
+    .bg-chess-grid {
+      background-image:
+        linear-gradient(45deg, rgba(201, 168, 76, 0.032) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(201, 168, 76, 0.032) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(201, 168, 76, 0.032) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(201, 168, 76, 0.032) 75%);
+      background-size: 64px 64px;
+      background-position: 0 0, 0 32px, 32px -32px, -32px 0;
+    }
+
+    /* Fine Matte Grain Overlay */
+    .bg-grain {
+      background-image: radial-gradient(rgba(245, 245, 240, 0.04) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    /* Glassmorphic Luxury Card */
+    .glass-card {
+      background: linear-gradient(160deg, rgba(20, 20, 26, 0.86), rgba(11, 11, 15, 0.92));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(201, 168, 76, 0.22);
+      box-shadow: 0 18px 45px -20px rgba(0, 0, 0, 0.85);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(201, 168, 76, 0.48);
+    }
+
+    /* Gold Button */
+    .btn-gold {
+      background: linear-gradient(135deg, #E5C97B 0%, #C9A84C 55%, #A7842F 100%);
+      color: #09090B;
+      box-shadow: 0 8px 24px -8px rgba(201, 168, 76, 0.55);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.07);
+      transform: translateY(-1px);
+    }
+
+    /* Gold Diamond Section Divider */
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .gold-divider::before,
+    .gold-divider::after {
+      content: '';
+      height: 1px;
+      flex: 1;
+      max-width: 240px;
+      background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.45), transparent);
+    }
+
+    /* Animated Video Showcase Pulse */
+    @keyframes slowFloat {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-6px) scale(1.02); }
+    }
+
+    .video-animate {
+      animation: slowFloat 4s ease-in-out infinite;
+    }
+
+    .video-paused {
+      animation-play-state: paused;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(201, 168, 76, 0.35);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-obsidian text-ivory relative selection:bg-gold selection:text-obsidian">
+
+  <!-- ==================== GLOBAL LAYERED LUXURY BACKGROUND ==================== -->
+  <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+    <div class="absolute inset-0 bg-chess-grid opacity-80"></div>
+    <div class="absolute inset-0 bg-grain opacity-50"></div>
+    <!-- Warm Ambient Gold Corner Glows -->
+    <div class="absolute -top-40 -left-40 w-[520px] h-[520px] rounded-full bg-gold/10 blur-[130px]"></div>
+    <div class="absolute top-1/3 -right-40 w-[460px] h-[460px] rounded-full bg-gold/8 blur-[140px]"></div>
+    <div class="absolute -bottom-48 left-1/3 w-[560px] h-[420px] rounded-full bg-goldDark/10 blur-[140px]"></div>
+  </div>
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 border-b border-gold/20 bg-obsidian/85 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
+
+      <!-- Brand Logo (Inline SVG Gold Laurel Emblem) -->
+      <a href="#top" onclick="goToSection(event, 'top')" class="flex items-center gap-3 group shrink-0">
+        <div id="nav-store-logo" class="w-11 h-11 rounded-full overflow-hidden border border-gold/60 bg-obsidian flex items-center justify-center shrink-0">
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#0D0D10" stroke="#C9A84C" stroke-width="1.5" />
+            <path d="M16 42C11 33 12 22 19 15" stroke="#E5C97B" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M48 42C53 33 52 22 45 15" stroke="#E5C97B" stroke-width="1.6" stroke-linecap="round" />
+            <circle cx="14" cy="28" r="1.8" fill="#C9A84C" />
+            <circle cx="16" cy="21" r="1.8" fill="#C9A84C" />
+            <circle cx="50" cy="28" r="1.8" fill="#C9A84C" />
+            <circle cx="48" cy="21" r="1.8" fill="#C9A84C" />
+            <text x="32" y="38" text-anchor="middle" fill="#E5C97B" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="700">M</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div id="nav-store-name" class="font-serif text-sm sm:text-base font-bold tracking-[0.14em] text-ivory group-hover:text-goldLight transition-colors uppercase">
+            MODERN FURNITURE
+          </div>
+          <div id="nav-store-handle" class="text-[10px] tracking-[0.22em] text-gold uppercase">
+            @modern_furniture888
+          </div>
+        </div>
+      </a>
+
+      <!-- Public 3-Link Menu (Admin is intentionally hidden) -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ivory/85">
+        <a href="#shop" onclick="goToSection(event, 'shop')" data-i18n="nav_shop" class="hover:text-goldLight transition-colors cursor-pointer">Shop</a>
+        <a href="#custom" onclick="goToSection(event, 'custom')" data-i18n="nav_custom" class="hover:text-goldLight transition-colors cursor-pointer">Custom Order</a>
+        <a href="#socials" onclick="goToSection(event, 'socials')" data-i18n="nav_socials" class="hover:text-goldLight transition-colors cursor-pointer">Socials &amp; Contact</a>
+      </nav>
+
+      <!-- Right Controls: Language, Google Auth, Bag, Mobile Menu -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <button
+          id="lang-toggle-btn"
+          onclick="toggleLanguage()"
+          class="px-3 py-2 rounded-full text-xs font-semibold border border-gold/40 text-goldLight bg-card/80 hover:border-gold hover:bg-cardHover transition-colors cursor-pointer"
+          aria-label="Switch language"
+        >
+          EN / ខ្មែរ
+        </button>
+
+        <!-- Auth Controls -->
+        <div id="auth-controls" class="flex items-center gap-2"></div>
+
+        <!-- Order Bag Button -->
+        <button
+          onclick="openBag()"
+          class="flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-semibold border border-gold/60 bg-gold/10 text-ivory hover:bg-gold hover:text-obsidian transition-colors cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span class="hidden sm:inline" data-i18n="nav_bag">Bag</span>
+          <span id="bag-count" class="px-1.5 py-0.5 rounded-full bg-gold text-obsidian text-[10px] font-bold">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          onclick="toggleMobileMenu()"
+          class="md:hidden p-2.5 rounded-full border border-gold/30 text-ivory hover:border-gold transition-colors cursor-pointer"
+          aria-label="Open menu"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-gold/20 bg-obsidian/95 backdrop-blur-xl px-6 py-4 space-y-3">
+      <a href="#shop" onclick="goToSection(event, 'shop'); closeMobileMenu();" data-i18n="nav_shop" class="block py-2 text-sm font-medium text-ivory hover:text-goldLight cursor-pointer">Shop</a>
+      <a href="#custom" onclick="goToSection(event, 'custom'); closeMobileMenu();" data-i18n="nav_custom" class="block py-2 text-sm font-medium text-ivory hover:text-goldLight cursor-pointer">Custom Order</a>
+      <a href="#socials" onclick="goToSection(event, 'socials'); closeMobileMenu();" data-i18n="nav_socials" class="block py-2 text-sm font-medium text-ivory hover:text-goldLight cursor-pointer">Socials &amp; Contact</a>
+      <button id="mobile-my-orders-btn" onclick="navigateTo('/my-orders'); closeMobileMenu();" data-i18n="nav_my_orders" class="hidden w-full text-left py-2 text-sm font-medium text-goldLight">My Orders</button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN STOREFRONT VIEW ==================== -->
+  <main id="storefront-view">
+
+    <!-- COMPACT LUXURY STORE BRAND HEADER / PROFILE BANNER -->
+    <section id="top" class="pt-10 pb-8 sm:pt-12 sm:pb-10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center sm:items-center gap-5 sm:gap-7 text-center sm:text-left">
+          <!-- Store Circular Gold-Bordered Logo Badge -->
+          <div id="banner-store-logo" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden border-2 border-gold/80 bg-obsidian shadow-[0_0_28px_-6px_rgba(201,168,76,0.55)] flex items-center justify-center shrink-0">
+            <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <circle cx="32" cy="32" r="30" fill="#0D0D10" stroke="#C9A84C" stroke-width="1.5" />
+              <path d="M16 42C11 33 12 22 19 15" stroke="#E5C97B" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M48 42C53 33 52 22 45 15" stroke="#E5C97B" stroke-width="1.6" stroke-linecap="round" />
+              <circle cx="14" cy="28" r="1.8" fill="#C9A84C" />
+              <circle cx="16" cy="21" r="1.8" fill="#C9A84C" />
+              <circle cx="50" cy="28" r="1.8" fill="#C9A84C" />
+              <circle cx="48" cy="21" r="1.8" fill="#C9A84C" />
+              <text x="32" y="38" text-anchor="middle" fill="#E5C97B" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="700">M</text>
+            </svg>
+          </div>
+
+          <!-- Store Title, Handle & Admin-Editable Description -->
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3 justify-center sm:justify-start">
+              <h1 id="banner-store-title" class="font-serif text-2xl sm:text-3xl font-bold text-ivory tracking-tight">
+                Modern Furniture
+              </h1>
+              <span id="banner-store-handle" class="text-xs font-semibold tracking-[0.18em] text-gold uppercase">
+                @modern_furniture888
+              </span>
+            </div>
+            <p id="banner-store-desc" class="mt-2.5 text-xs sm:text-sm text-muted leading-relaxed max-w-2xl">
+              High-quality chess boards &amp; collectible sets. In-stock &amp; custom pre-order with premium gift packaging.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP / CATALOG SECTION (IMMEDIATELY BELOW BRAND BANNER) -->
+    <section id="shop" class="scroll-mt-24 pt-4 pb-16 sm:pb-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <p data-i18n="shop_eyebrow" class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">CURATED COLLECTION</p>
+          <h2 data-i18n="shop_title" class="font-serif text-3xl sm:text-4xl font-bold text-ivory">Chess Boards &amp; Sets</h2>
+          <p data-i18n="shop_subtitle" class="mt-2.5 text-sm text-muted">
+            Tap any chess set to view all photo angles, video preview, and exact Chess Box Parameters.
+          </p>
+        </div>
+
+        <!-- 4 Simple Filter Tabs -->
+        <div id="filter-tabs" class="flex flex-wrap items-center justify-center gap-2.5 mb-10"></div>
+
+        <!-- Product Grid -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- GOLD DIAMOND DIVIDER -->
+    <div class="gold-divider max-w-4xl mx-auto px-6">
+      <span class="text-gold text-xs">◆</span>
+    </div>
+
+    <!-- CUSTOM PRE-ORDER SECTION -->
+    <section id="custom" class="scroll-mt-24 py-16 sm:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-10">
+          <div class="text-center mb-8">
+            <p data-i18n="custom_eyebrow" class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">TAILORED FOR YOU</p>
+            <h2 data-i18n="custom_title" class="font-serif text-3xl sm:text-4xl font-bold text-ivory">Custom Pre-Order</h2>
+            <p data-i18n="custom_subtitle" class="mt-2 text-sm text-muted max-w-xl mx-auto">
+              Choose your preferred material, board size, and gift wrapping — we will copy your request ready to send in one tap.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+            <div>
+              <label data-i18n="custom_label_material" class="block text-gold font-semibold mb-1.5">Board Style / Material</label>
+              <select id="custom-material" onchange="updateCustomPreview()" class="w-full rounded-2xl bg-obsidian border border-gold/30 px-4 py-3 text-ivory focus:outline-none focus:border-gold">
+                <option value="Walnut &amp; Maple Wood">Walnut &amp; Maple Wood</option>
+                <option value="Rosewood Tournament">Rosewood Tournament</option>
+                <option value="Obsidian &amp; Marble">Obsidian &amp; Marble</option>
+                <option value="Custom Resin Art Board">Custom Resin Art Board</option>
+                <option value="Travel Magnetic Walnut">Travel Magnetic Walnut</option>
+              </select>
+            </div>
+            <div>
+              <label data-i18n="custom_label_size" class="block text-gold font-semibold mb-1.5">Preferred Size</label>
+              <select id="custom-size" onchange="updateCustomPreview()" class="w-full rounded-2xl bg-obsidian border border-gold/30 px-4 py-3 text-ivory focus:outline-none focus:border-gold">
+                <option value="Compact Travel (25–30 cm)">Compact Travel (25–30 cm)</option>
+                <option value="Standard Classic (34–38 cm)" selected>Standard Classic (34–38 cm)</option>
+                <option value="Luxury Display (40–45 cm)">Luxury Display (40–45 cm)</option>
+              </select>
+            </div>
+            <div>
+              <label data-i18n="custom_label_packaging" class="block text-gold font-semibold mb-1.5">Gift Packaging / Engraving</label>
+              <select id="custom-packaging" onchange="updateCustomPreview()" class="w-full rounded-2xl bg-obsidian border border-gold/30 px-4 py-3 text-ivory focus:outline-none focus:border-gold">
+                <option value="Standard Velvet Box">Standard Velvet Box</option>
+                <option value="Premium Gift Wrap + Ribbon">Premium Gift Wrap + Ribbon</option>
+                <option value="Custom Name Engraving">Custom Name Engraving</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mt-4 text-xs">
+            <label data-i18n="custom_label_notes" class="block text-gold font-semibold mb-1.5">Additional Notes (Optional)</label>
+            <input
+              id="custom-notes"
+              oninput="updateCustomPreview()"
+              type="text"
+              placeholder="e.g. Need by Friday, gold pieces preferred..."
+              class="w-full rounded-2xl bg-obsidian border border-gold/30 px-4 py-3 text-ivory placeholder-muted/60 focus:outline-none focus:border-gold"
+            />
+          </div>
+
+          <!-- Live Message Preview -->
+          <div class="mt-5 rounded-2xl bg-obsidian/90 border border-gold/20 p-4">
+            <div data-i18n="custom_preview_label" class="text-[11px] font-semibold uppercase tracking-wider text-gold mb-1.5">Message Preview</div>
+            <p id="custom-preview-text" class="text-xs text-ivory/90 leading-relaxed whitespace-pre-line"></p>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button onclick="sendCustomOrder('instagram')" data-i18n="custom_btn_ig" class="py-3.5 px-6 rounded-full btn-gold text-xs font-semibold cursor-pointer">
+              Copy &amp; Send via Instagram
+            </button>
+            <button onclick="sendCustomOrder('tiktok')" data-i18n="custom_btn_tt" class="py-3.5 px-6 rounded-full border border-gold/50 bg-obsidian hover:bg-cardHover text-ivory text-xs font-semibold transition-colors cursor-pointer">
+              Copy &amp; Send via TikTok
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLD DIAMOND DIVIDER -->
+    <div class="gold-divider max-w-4xl mx-auto px-6">
+      <span class="text-gold text-xs">◆</span>
+    </div>
+
+    <!-- SOCIALS & CONTACT SECTION -->
+    <section id="socials" class="scroll-mt-24 py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p data-i18n="socials_eyebrow" class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">CONNECT WITH US</p>
+          <h2 data-i18n="socials_title" class="font-serif text-3xl sm:text-4xl font-bold text-ivory">Socials &amp; Direct Order</h2>
+          <p data-i18n="socials_subtitle" class="mt-3 text-sm text-muted">
+            Follow our official pages for daily in-stock drops, unboxing videos, and fast DM ordering.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Instagram Card -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/35 flex items-center justify-center text-gold mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-ivory">Instagram</h3>
+              <p class="text-xs text-gold font-medium mt-0.5">@modern_furniture888</p>
+              <p data-i18n="social_ig_desc" class="text-xs text-muted mt-3 leading-relaxed">
+                Browse 565+ posts, daily in-stock highlights, customer feedback, and DM to order directly.
+              </p>
+            </div>
+            <a
+              id="social-ig-link"
+              href="https://www.instagram.com/modern_furniture888/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="social_ig_btn"
+              class="mt-6 block text-center py-3 rounded-full btn-gold text-xs font-semibold"
+            >
+              Open Instagram
+            </a>
+          </div>
+
+          <!-- TikTok Card -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/35 flex items-center justify-center text-gold mb-4">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64c.298 0 .594.046.88.14V9.4a6.33 6.33 0 00-.88-.06A6.34 6.34 0 003.14 15.7a6.34 6.34 0 0010.86 4.43 6.28 6.28 0 001.82-4.44V8.87a8.16 8.16 0 004.77 1.52V6.94c-.34 0-.68-.09-1-.25z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-ivory">TikTok</h3>
+              <p class="text-xs text-gold font-medium mt-0.5">@modern_furniture888</p>
+              <p data-i18n="social_tt_desc" class="text-xs text-muted mt-3 leading-relaxed">
+                Watch close-up chess board showcases, unboxing clips, and packaging videos before you buy.
+              </p>
+            </div>
+            <a
+              id="social-tt-link"
+              href="https://www.tiktok.com/@modern_furniture888"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="social_tt_btn"
+              class="mt-6 block text-center py-3 rounded-full border border-gold/50 bg-obsidian hover:bg-cardHover text-ivory text-xs font-semibold transition-colors"
+            >
+              Open TikTok
+            </a>
+          </div>
+
+          <!-- Editable Telegram / Phone Card -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/35 flex items-center justify-center text-gold mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+              </div>
+              <h3 data-i18n="social_more_title" class="font-serif text-xl font-bold text-ivory">Telegram / Direct Line</h3>
+              <p data-i18n="social_more_handle" class="text-xs text-gold font-medium mt-0.5">Ready to Connect</p>
+              <p data-i18n="social_more_desc" class="text-xs text-muted mt-3 leading-relaxed">
+                Space reserved for your Telegram link, Facebook Page, or store hotline number anytime you want to add it.
+              </p>
+            </div>
+            <button
+              onclick="copyStoreHandle()"
+              data-i18n="social_more_btn"
+              class="mt-6 w-full py-3 rounded-full border border-gold/40 bg-obsidian hover:border-gold text-goldLight text-xs font-semibold transition-colors cursor-pointer"
+            >
+              Copy Store Handle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-gold/20 bg-obsidian/80 py-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+        <div class="flex items-center gap-2">
+          <span class="font-serif text-ivory font-semibold tracking-wider">MODERN FURNITURE</span>
+          <span>•</span>
+          <span>@modern_furniture888</span>
+        </div>
+        <div data-i18n="footer_note">Luxury Chess Sets • In-Stock &amp; Pre-Order • Phnom Penh &amp; Provinces</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== CUSTOMER MY ORDERS VIEW ==================== -->
+  <section id="my-orders-view" class="hidden py-12 sm:py-16 min-h-[75vh]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-1" data-i18n="orders_eyebrow">CUSTOMER ACCOUNT</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory" data-i18n="orders_title">My Orders</h2>
+          <p id="my-orders-email" class="text-xs text-muted mt-1"></p>
+        </div>
+        <button
+          onclick="navigateTo('/')"
+          data-i18n="btn_back_shop"
+          class="px-5 py-2.5 rounded-full border border-gold/45 text-xs font-semibold text-ivory hover:border-gold hover:bg-cardHover transition-colors cursor-pointer self-start"
+        >
+          ← Back to Shop
+        </button>
+      </div>
+      <div id="my-orders-list" class="space-y-4"></div>
+    </div>
+  </section>
+
+  <!-- ==================== HIDDEN ADMIN DASHBOARD VIEW (/admin) ==================== -->
+  <section id="admin-view" class="hidden py-10 sm:py-14 min-h-[80vh]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-gold/20">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-[11px] font-semibold uppercase tracking-widest mb-2">
+            Admin Console • /admin
+          </div>
+          <h2 class="font-serif text-3xl font-bold text-ivory">Modern Furniture Management</h2>
+          <p id="admin-user-email" class="text-xs text-muted mt-1"></p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button onclick="navigateTo('/')" class="px-4 py-2.5 rounded-full border border-gold/40 text-xs font-semibold text-ivory hover:border-gold transition-colors cursor-pointer">
+            ← View Storefront
+          </button>
+          <button onclick="handleSignOut()" class="px-4 py-2.5 rounded-full bg-red-950/70 border border-red-500/40 text-red-200 text-xs font-semibold hover:bg-red-900/70 transition-colors cursor-pointer">
+            Sign Out
+          </button>
+        </div>
+      </div>
+
+      <!-- Admin Stats -->
+      <div id="admin-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8"></div>
+
+      <!-- Admin Tabs -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-6">
+        <button id="admin-tab-profile" onclick="switchAdminTab('profile')" class="px-5 py-2.5 rounded-full text-xs font-semibold btn-gold cursor-pointer">
+          Store Profile
+        </button>
+        <button id="admin-tab-orders" onclick="switchAdminTab('orders')" class="px-5 py-2.5 rounded-full text-xs font-semibold bg-card border border-gold/30 text-ivory hover:border-gold cursor-pointer">
+          All Orders
+        </button>
+        <button id="admin-tab-products" onclick="switchAdminTab('products')" class="px-5 py-2.5 rounded-full text-xs font-semibold bg-card border border-gold/30 text-ivory hover:border-gold cursor-pointer">
+          Products (Add / Edit / Delete)
+        </button>
+        <button id="admin-tab-rules" onclick="switchAdminTab('rules')" class="px-5 py-2.5 rounded-full text-xs font-semibold bg-card border border-gold/30 text-ivory hover:border-gold cursor-pointer">
+          Firebase Security Rules
+        </button>
+      </div>
+
+      <!-- Tab 1: Store Profile (Logo, Title, Description, Socials) -->
+      <div id="admin-panel-profile" class="glass-card rounded-3xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <h3 class="font-serif text-xl font-bold text-ivory">Store Profile &amp; Brand Banner</h3>
+            <p class="text-xs text-muted mt-0.5">Edit the store logo, title, handle, bilingual description, and social links shown at the top of the website.</p>
+          </div>
+        </div>
+
+        <form id="admin-profile-form" onsubmit="saveStoreProfile(event)" class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <!-- Live Logo Preview -->
+          <div class="md:col-span-2 flex flex-col sm:flex-row items-center gap-4 p-4 rounded-2xl bg-obsidian/80 border border-gold/25">
+            <div id="admin-logo-preview" class="w-16 h-16 rounded-full overflow-hidden border-2 border-gold bg-obsidian flex items-center justify-center shrink-0"></div>
+            <div class="flex-1 w-full">
+              <label class="block text-gold font-semibold mb-1">Store Logo Image URL (optional)</label>
+              <div class="flex gap-2">
+                <input
+                  id="profile-logo-url"
+                  type="url"
+                  oninput="updateAdminLogoPreview()"
+                  class="flex-1 rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold"
+                  placeholder="https://... (leave blank for default gold laurel M logo)"
+                />
+                <button
+                  type="button"
+                  onclick="clearStoreLogoUrl()"
+                  class="px-3.5 py-2.5 rounded-xl border border-gold/30 text-muted hover:text-ivory hover:border-gold cursor-pointer shrink-0"
+                >
+                  Use Default
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-gold font-semibold mb-1">Store Title / Name *</label>
+            <input id="profile-name" required class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="Modern Furniture" />
+          </div>
+          <div>
+            <label class="block text-gold font-semibold mb-1">Store Handle / Subtitle *</label>
+            <input id="profile-handle" required class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="@modern_furniture888" />
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-gold font-semibold mb-1">Store Description (English) *</label>
+            <textarea id="profile-desc-en" rows="2" required class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold resize-none"></textarea>
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-gold font-semibold mb-1">Store Description (Khmer) *</label>
+            <textarea id="profile-desc-kh" rows="2" required class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold resize-none"></textarea>
+          </div>
+          <div>
+            <label class="block text-gold font-semibold mb-1">Instagram URL</label>
+            <input id="profile-ig-url" type="url" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="https://www.instagram.com/modern_furniture888/" />
+          </div>
+          <div>
+            <label class="block text-gold font-semibold mb-1">TikTok URL</label>
+            <input id="profile-tt-url" type="url" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="https://www.tiktok.com/@modern_furniture888" />
+          </div>
+          <div class="md:col-span-2 flex justify-end pt-2">
+            <button type="submit" class="px-7 py-3 rounded-full btn-gold font-semibold cursor-pointer">
+              Save Store Profile
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Tab 2: All Orders -->
+      <div id="admin-panel-orders" class="hidden glass-card rounded-3xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div>
+            <h3 class="font-serif text-xl font-bold text-ivory">All Customer Orders</h3>
+            <p class="text-xs text-muted mt-0.5">Live orders from Firestore. Update order status or delete orders anytime.</p>
+          </div>
+        </div>
+        <div id="admin-orders-container" class="overflow-x-auto"></div>
+      </div>
+
+      <!-- Tab 3: Products Management (Add / Edit / Delete) -->
+      <div id="admin-panel-products" class="hidden glass-card rounded-3xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <h3 class="font-serif text-xl font-bold text-ivory">Store Products</h3>
+            <p class="text-xs text-muted mt-0.5">Add new chess sets, edit prices/stock/media, or delete items.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button onclick="seedDefaultProducts()" class="px-4 py-2.5 rounded-full border border-gold/40 text-xs font-semibold text-goldLight hover:border-gold cursor-pointer">
+              Seed Default 6 Sets
+            </button>
+            <button onclick="openProductForm()" class="px-5 py-2.5 rounded-full btn-gold text-xs font-semibold cursor-pointer">
+              + Add New Product
+            </button>
+          </div>
+        </div>
+
+        <div id="admin-product-form-wrap" class="hidden mb-6 p-5 rounded-2xl bg-obsidian/90 border border-gold/30">
+          <div class="flex items-center justify-between mb-4">
+            <h4 id="admin-product-form-title" class="font-serif text-lg font-bold text-goldLight">Add New Product</h4>
+            <button onclick="closeProductForm()" class="text-muted hover:text-ivory text-sm cursor-pointer">✕</button>
+          </div>
+          <form id="admin-product-form" onsubmit="saveProductForm(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+            <input type="hidden" id="prod-edit-id" />
+            <div>
+              <label class="block text-gold font-semibold mb-1">Product Name (EN) *</label>
+              <input id="prod-name-en" required class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="e.g. Royal Mini Wooden Set" />
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">Product Name (KH)</label>
+              <input id="prod-name-kh" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="ឈ្មោះផលិតផលជាភាសាខ្មែរ" />
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">Price (USD) *</label>
+              <input id="prod-price" type="number" min="1" step="1" required class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="68" />
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">Stock Status *</label>
+              <select id="prod-status" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold">
+                <option value="in_stock">In Stock</option>
+                <option value="pre_order">Pre-Order</option>
+                <option value="sold_out">Sold Out</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">Board Size</label>
+              <input id="prod-size" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="35 × 35 × 5 cm" />
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">King Height</label>
+              <input id="prod-king" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="7.5 cm" />
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">Material</label>
+              <input id="prod-material" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="Walnut &amp; Maple Wood" />
+            </div>
+            <div>
+              <label class="block text-gold font-semibold mb-1">Box / Packaging</label>
+              <input id="prod-packaging" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="Velvet Interior + Gift Box" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-gold font-semibold mb-1">Main Photo URL (optional — leave blank for luxury SVG)</label>
+              <input id="prod-image-url" type="url" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="https://..." />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-gold font-semibold mb-1">Video URL (optional .mp4)</label>
+              <input id="prod-video-url" type="url" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="https://.../unboxing.mp4" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-gold font-semibold mb-1">Short Summary (EN)</label>
+              <input id="prod-summary-en" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold" placeholder="Short 1-line summary shown on product card" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-gold font-semibold mb-1">Full Description (EN)</label>
+              <textarea id="prod-desc-en" rows="2" class="w-full rounded-xl bg-card border border-gold/30 px-3.5 py-2.5 text-ivory focus:outline-none focus:border-gold resize-none" placeholder="Detailed description for product modal"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex justify-end gap-2.5 pt-2">
+              <button type="button" onclick="closeProductForm()" class="px-5 py-2.5 rounded-full border border-gold/30 text-muted hover:text-ivory cursor-pointer">Cancel</button>
+              <button type="submit" class="px-6 py-2.5 rounded-full btn-gold font-semibold cursor-pointer">Save Product</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="admin-products-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Tab 4: Firebase Security Rules -->
+      <div id="admin-panel-rules" class="hidden glass-card rounded-3xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="font-serif text-xl font-bold text-ivory">Firestore Security Rules (Backend Protection)</h3>
+            <p class="text-xs text-muted mt-0.5">Paste these rules into Firebase Console → Firestore Database → Rules to enforce admin and customer order protection on the server.</p>
+          </div>
+          <button onclick="copySecurityRules()" class="px-5 py-2.5 rounded-full btn-gold text-xs font-semibold cursor-pointer shrink-0">
+            Copy Security Rules
+          </button>
+        </div>
+        <pre id="firestore-rules-code" class="rounded-2xl bg-obsidian border border-gold/25 p-4 text-xs text-goldLight overflow-x-auto leading-relaxed font-mono"></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUCT DETAIL & MULTI-MEDIA MODAL ==================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/80 backdrop-blur-md">
+    <div class="absolute inset-0" onclick="closeModal()"></div>
+    <div id="product-modal-content" class="relative z-10 w-full max-w-3xl max-h-[92vh] overflow-y-auto glass-card rounded-3xl p-5 sm:p-7"></div>
+  </div>
+
+  <!-- ==================== CENTERED ORDER BAG MODAL ==================== -->
+  <div id="bag-drawer" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md">
+    <div class="absolute inset-0" onclick="closeBag()"></div>
+    <div class="relative z-10 w-full max-w-lg max-h-[85vh] glass-card rounded-3xl overflow-hidden flex flex-col">
+      <div class="p-5 sm:p-6 border-b border-gold/20 flex items-center justify-between">
+        <div>
+          <h3 data-i18n="bag_title" class="font-serif text-xl font-bold text-ivory">Your Order Bag</h3>
+          <p data-i18n="bag_subtitle" class="text-[11px] text-muted">Save directly to My Orders or copy for DM</p>
+        </div>
+        <button onclick="closeBag()" class="w-9 h-9 rounded-full border border-gold/30 text-muted hover:text-ivory hover:border-gold flex items-center justify-center cursor-pointer" aria-label="Close bag">✕</button>
+      </div>
+
+      <div id="bag-items" class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-3"></div>
+
+      <div class="p-5 sm:p-6 border-t border-gold/20 bg-obsidian/70 space-y-2.5">
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-muted" data-i18n="bag_total">Estimated Total</span>
+          <span id="bag-total" class="font-serif text-2xl font-bold text-gold">$0</span>
+        </div>
+        <button onclick="placeOnlineOrder()" data-i18n="bag_place_order" class="w-full py-3.5 rounded-full btn-gold text-xs font-semibold cursor-pointer">
+          Place Order Online (Save to My Orders)
+        </button>
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="checkoutBag('instagram')" data-i18n="bag_checkout_ig" class="py-2.5 px-2 rounded-full bg-obsidian border border-gold/45 hover:bg-cardHover text-ivory text-[11px] font-semibold transition-colors cursor-pointer">
+            Instagram DM
+          </button>
+          <button onclick="checkoutBag('tiktok')" data-i18n="bag_checkout_tt" class="py-2.5 px-2 rounded-full bg-obsidian border border-gold/45 hover:bg-cardHover text-ivory text-[11px] font-semibold transition-colors cursor-pointer">
+            TikTok DM
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CUSTOM CONFIRMATION MODAL ==================== -->
+  <div id="confirm-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="absolute inset-0" onclick="closeConfirmModal()"></div>
+    <div class="relative z-10 w-full max-w-sm glass-card rounded-3xl p-6 text-center">
+      <h4 id="confirm-modal-title" class="font-serif text-xl font-bold text-ivory">Confirm Action</h4>
+      <p id="confirm-modal-message" class="text-xs text-muted mt-2 leading-relaxed"></p>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <button onclick="closeConfirmModal()" class="px-5 py-2.5 rounded-full border border-gold/30 text-xs font-semibold text-ivory hover:border-gold cursor-pointer">Cancel</button>
+        <button onclick="confirmModalAction()" class="px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-500 text-white text-xs font-semibold cursor-pointer">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] hidden items-center gap-2.5 px-5 py-3 rounded-full bg-obsidian/95 border border-gold text-ivory text-xs font-medium shadow-2xl">
+    <span class="w-2 h-2 rounded-full bg-gold"></span>
+    <span id="toast-text"></span>
+  </div>
+
+  <!-- ==================== APPLICATION & FIREBASE ES MODULE ==================== -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+    import {
+      getAuth,
+      GoogleAuthProvider,
+      signInWithPopup,
+      signInWithRedirect,
+      getRedirectResult,
+      signOut,
+      signInAnonymously,
+      signInWithCustomToken,
+      onAuthStateChanged,
+    } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+    import {
+      getFirestore,
+      collection,
+      query,
+      where,
+      doc,
+      setDoc,
+      addDoc,
+      updateDoc,
+      deleteDoc,
+      onSnapshot,
+    } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+
+    /* ==================== SINGLE CONFIG OBJECT (EDIT ADMIN EMAILS HERE) ==================== */
+    const APP_CONFIG = {
+      // Replace or add your real admin Gmail address(es) below (lowercase)
+      ADMIN_EMAILS: [
+        'admin@modernfurniture.com',
+        'owner@modernfurniture888.com',
+      ],
+      STORE: {
+        name: 'Modern Furniture',
+        handle: '@modern_furniture888',
+        logoUrl: '',
+        descEn: 'High-quality chess boards & collectible sets. In-stock & custom pre-order with premium gift packaging.',
+        descKh: 'ក្តារអុក និងឈុតអុកប្រណីតគុណភាពខ្ពស់។ មានក្នុងស្តុក និងទទួលកម្ម៉ង់ធ្វើតាមចិត្ត ជាមួយការវេចខ្ចប់បែបប្រណីត។',
+        instagramUrl: 'https://www.instagram.com/modern_furniture888/',
+        tiktokUrl: 'https://www.tiktok.com/@modern_furniture888',
+      },
+      // Used automatically when hosted outside this preview environment
+      STANDALONE_FIREBASE_CONFIG: {
+        apiKey: 'YOUR_FIREBASE_API_KEY',
+        authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
+        projectId: 'YOUR_PROJECT_ID',
+        storageBucket: 'YOUR_PROJECT_ID.appspot.com',
+        messagingSenderId: 'YOUR_SENDER_ID',
+        appId: 'YOUR_APP_ID',
+      },
+    };
+
+    let STORE_PROFILE = { ...va.STORE };
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'modern-furniture-chess';
+    const firebaseConfig =
+      typeof __firebase_config !== 'undefined' && __firebase_config
+        ? JSON.parse(__firebase_config)
+        : APP_CONFIG.STANDALONE_FIREBASE_CONFIG;
+
+    /* ==================== 6 LUXURY DEFAULT CHESS PRODUCTS ==================== */
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'royal-mini',
+        status: 'in_stock',
+        price: 68,
+        imageUrl: '',
+        media: [
+          { type: 'image', preset: 'board', url: '', labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: '', labelKey: 'media_video' },
+        ],
+        palette: { bg: '#2B151A', frame: '#4E2F1B', light: '#EFE3CB', dark: '#5E3921', accent: '#1E5B3A' },
+        en: {
+          name: 'Royal Mini Wooden Set',
+          summary: 'Folding walnut & maple box with velvet green interior and travel pouch.',
+          desc: 'Crafted for collectors and everyday players. Features a smoothly polished folding wooden chess box with fitted green velvet slots to protect every piece.',
+          size: '30 × 30 × 5 cm',
+          king: '6.5 cm',
+          material: 'Walnut & Maple Wood',
+          packaging: 'Velvet Interior + Felt Pouch',
+        },
+        kh: {
+          name: 'ឈុតអុកឈើ Royal Mini',
+          summary: 'ប្រអប់ឈើបត់បាន មានស្រទាប់កំញីពណ៌បៃតង និងថង់ដាក់សម្រាប់ធ្វើដំណើរ។',
+          desc: 'រចនាឡើងយ៉ាងប្រណីតសម្រាប់អ្នកស្រឡាញ់អុក មានប្រអប់ឈើរលោងបត់បាន និងប្រឡោះកំញីពណ៌បៃតងការពារកូនអុកនីមួយៗបានយ៉ាងល្អ។',
+          size: '30 × 30 × 5 cm',
+          king: '6.5 cm',
+          material: 'ឈើ Walnut & Maple',
+          packaging: 'ប្រអប់កំញី + ថង់ដាក់',
+        },
+      },
+      {
+        id: 'classic-3in1',
+        status: 'in_stock',
+        price: 55,
+        imageUrl: '',
+        media: [
+          { type: 'image', preset: 'board', url: '', labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: '', labelKey: 'media_video' },
+        ],
+        palette: { bg: '#281620', frame: '#24344D', light: '#F4F1EA', dark: '#2E4365', accent: '#C9A84C' },
+        en: {
+          name: '3-in-1 Classic Chess, Checkers & Backgammon',
+          summary: 'Navy & ivory folding board with full 3-game kit and drawstring pouches.',
+          desc: 'Three timeless strategy games in one refined set. Includes chess pieces, checkers, backgammon dice, and two natural linen storage pouches.',
+          size: '34 × 34 × 4.5 cm',
+          king: '7.0 cm',
+          material: 'Lacquered Hardwood',
+          packaging: 'Gift Box + 2 Linen Pouches',
+        },
+        kh: {
+          name: 'ឈុត 3-in-1 (អុក ដាម និង Backgammon)',
+          summary: 'ក្តារពណ៌ខៀវចាស់លាយស បត់បាន មានគ្រប់ឧបករណ៍លេងទាំង ៣ មុខ។',
+          desc: 'ឈុតហ្គេមយុទ្ធសាស្ត្រ ៣ ក្នុង ១ រួមមានកូនអុក កូនដាម គ្រាប់ឡុកឡាក់ និងថង់ក្រណាត់ស្អាតចំនួន ២ សម្រាប់រក្សាទុក។',
+          size: '34 × 34 × 4.5 cm',
+          king: '7.0 cm',
+          material: 'ឈើរឹងលាបថ្នាំរលោង',
+          packaging: 'ប្រអប់អំណោយ + ថង់ក្រណាត់ ២',
+        },
+      },
+      {
+        id: 'imperial-marble',
+        status: 'pre_order',
+        price: 185,
+        imageUrl: '',
+        media: [
+          { type: 'image', preset: 'board', url: '', labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: '', labelKey: 'media_video' },
+        ],
+        palette: { bg: '#15171D', frame: '#2B2B31', light: '#E9E6DF', dark: '#1C1C22', accent: '#E5C97B' },
+        en: {
+          name: 'Imperial Obsidian & Marble Edition',
+          summary: 'Polished stone board paired with solid weighted gold & silver pieces.',
+          desc: 'A statement centerpiece for luxury living rooms and executive offices. Hand-polished marble surface with weighted metallic chessmen.',
+          size: '40 × 40 × 5 cm',
+          king: '8.5 cm',
+          material: 'Polished Marble & Alloy',
+          packaging: 'Padded Luxury Gift Case',
+        },
+        kh: {
+          name: 'ឈុតអុកថ្មម៉ាប Imperial ពណ៌ខ្មៅ-មាស',
+          summary: 'ក្តារថ្មម៉ាបរលោងប្រណីត ជាមួយកូនអុកលោហៈពណ៌មាស និងប្រាក់។',
+          desc: 'ស័ក្តិសមបំផុតសម្រាប់ដាក់តាំងក្នុងបន្ទប់ទទួលភ្ញៀវ ឬការិយាល័យប្រណីត ជាមួយផ្ទៃថ្មម៉ាបរលោង និងកូនអុកលោហៈធ្ងន់ល្អ។',
+          size: '40 × 40 × 5 cm',
+          king: '8.5 cm',
+          material: 'ថ្មម៉ាបរលោង និងលោហៈ',
+          packaging: 'ប្រអប់អំណោយការពារពិសេស',
+        },
+      },
+      {
+        id: 'grandmaster-mahogany',
+        status: 'sold_out',
+        price: 145,
+        imageUrl: '',
+        media: [
+          { type: 'image', preset: 'board', url: '', labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: '', labelKey: 'media_video' },
+        ],
+        palette: { bg: '#211417', frame: '#4A1F1B', light: '#EADBC4', dark: '#3F1B17', accent: '#C9A84C' },
+        en: {
+          name: 'Grandmaster Mahogany Collector',
+          summary: 'Limited-edition mahogany chest with individually fitted velvet slots.',
+          desc: 'One of our most requested limited releases. Features deep mahogany grain, brass clasps, custom fitted interior, and heirloom-grade wooden pieces.',
+          size: '45 × 45 × 6.5 cm',
+          king: '9.5 cm',
+          material: 'Solid Mahogany Wood',
+          packaging: 'Collector Velvet Chest',
+        },
+        kh: {
+          name: 'ឈុតអុកឈើ Mahogany ពិសេស',
+          summary: 'ឈុតពិសេសមានកំណត់ ប្រអប់ឈើ Mahogany ជាមួយប្រឡោះកំញី។',
+          desc: 'ជាឈុតដែលលក់ដាច់ និងមានការគាំទ្រខ្លាំងបំផុត មានសាច់ឈើ Mahogany ស្អាតប្រណីត និងប្រអប់រក្សាទុកយ៉ាងមានសណ្ដាប់ធ្នាប់។',
+          size: '45 × 45 × 6.5 cm',
+          king: '9.5 cm',
+          material: 'ឈើ Mahogany សុទ្ធ',
+          packaging: 'ប្រអប់ឈើកំញីពិសេស',
+        },
+      },
+      {
+        id: 'custom-resin-art',
+        status: 'pre_order',
+        price: 110,
+        imageUrl: '',
+        media: [
+          { type: 'image', preset: 'board', url: '', labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: '', labelKey: 'media_video' },
+        ],
+        palette: { bg: '#161B26', frame: '#2A3F5F', light: '#EAF2FF', dark: '#1B2D45', accent: '#E5C97B' },
+        en: {
+          name: 'Custom Resin Art Board',
+          summary: 'Hand-poured gold-leaf & deep ocean resin board crafted to your palette.',
+          desc: 'Each resin chess board is poured by hand with real gold leaf accents and crystal-clear gloss finish. Custom colors available on pre-order.',
+          size: '38 × 38 × 3 cm',
+          king: '8.0 cm',
+          material: 'Crystal Epoxy Resin & Gold Leaf',
+          packaging: 'Foam-Fitted Gift Box',
+        },
+        kh: {
+          name: 'ក្តារអុកសិល្បៈ Resin កម្ម៉ង់ពិសេស',
+          summary: 'ក្តារ Resin ចាក់ដោយដៃ មានកម្ទេចមាសប្រណីត អាចរើសពណ៌បាន។',
+          desc: 'ក្តារអុក Resin នីមួយៗត្រូវបានចាក់ដោយដៃយ៉ាងផ្ចិតផ្ចង់ មានពន្លឺរលោង និងកម្ទេចមាសស្អាតប្លែកភ្នែក។',
+          size: '38 × 38 × 3 cm',
+          king: '8.0 cm',
+          material: 'Epoxy Resin & សន្លឹកមាស',
+          packaging: 'ប្រអប់អំណោយការពារពិសេស',
+        },
+      },
+      {
+        id: 'travel-magnetic-walnut',
+        status: 'in_stock',
+        price: 42,
+        imageUrl: '',
+        media: [
+          { type: 'image', preset: 'board', url: '', labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: '', labelKey: 'media_video' },
+        ],
+        palette: { bg: '#1D1815', frame: '#593A24', light: '#F3E7D3', dark: '#4A2F1D', accent: '#D4AF37' },
+        en: {
+          name: 'Travel Magnetic Walnut Set',
+          summary: 'Slim magnetic walnut board with secure interior foam tray for trips.',
+          desc: 'Lightweight, modern, and easy to carry anywhere. Strong magnetic pieces stay firmly in place whether you play at a café or on a flight.',
+          size: '26 × 26 × 2.8 cm',
+          king: '5.2 cm',
+          material: 'Walnut Wood & Magnet',
+          packaging: 'Compact Travel Sleeve',
+        },
+        kh: {
+          name: 'ឈុតអុកឈើមេដែកសម្រាប់ធ្វើដំណើរ',
+          summary: 'រាងស្តើងស្រាល មានមេដែកជាប់ល្អ ងាយស្រួលយកតាមខ្លួន។',
+          desc: 'ងាយស្រួលយកតាមខ្លួនគ្រប់ទីកន្លែង កូនអុកមានមេដែកឆក់ជាប់ល្អ មិនងាយជ្រុះពេលលេងនៅហាងកាហ្វេ ឬពេលធ្វើដំណើរ។',
+          size: '26 × 26 × 2.8 cm',
+          king: '5.2 cm',
+          material: 'ឈើ Walnut & មេដែក',
+          packaging: 'ប្រអប់តូចសម្រាប់ធ្វើដំណើរ',
+        },
+      },
+    ];
+
+    /* ==================== TRANSLATIONS (EN / KH) ==================== */
+    const I18N = {
+      en: {
+        nav_shop: 'Shop',
+        nav_custom: 'Custom Order',
+        nav_socials: 'Socials & Contact',
+        nav_bag: 'Bag',
+        nav_my_orders: 'My Orders',
+        auth_login: 'Sign in with Google',
+        auth_login_short: 'Login',
+        auth_signout: 'Sign Out',
+        orders_eyebrow: 'CUSTOMER ACCOUNT',
+        orders_title: 'My Orders',
+        orders_empty: 'You have not placed any online orders yet.',
+        btn_back_shop: '← Back to Shop',
+        hero_badge: 'IN-STOCK & CUSTOM PRE-ORDER',
+        hero_title: 'Timeless Luxury Chess Sets',
+        hero_subtitle: 'Handpicked wooden, marble, and travel chess boards with fitted velvet interiors and premium gift packaging — ready to ship or custom made to order.',
+        hero_cta_primary: 'Browse In-Stock',
+        hero_cta_secondary: 'Custom Pre-Order',
+        trust_1: 'Ready In-Stock & Pre-Order',
+        trust_2: 'Premium Gift Packaging',
+        trust_3: 'Delivery Across Cambodia',
+        shop_eyebrow: 'CURATED COLLECTION',
+        shop_title: 'Chess Boards & Sets',
+        shop_subtitle: 'Tap any chess set to view all photo angles, video preview, and exact Chess Box Parameters.',
+        filter_all: 'All',
+        filter_in_stock: 'In Stock',
+        filter_pre_order: 'Pre-Order',
+        filter_sold_out: 'Sold Out',
+        badge_in_stock: 'In Stock',
+        badge_pre_order: 'Pre-Order',
+        badge_sold_out: 'Sold Out',
+        btn_view_details: 'View Details',
+        spec_title: 'Chess Box Parameters',
+        spec_size: 'Board Size',
+        spec_king: 'King Height',
+        spec_material: 'Material',
+        spec_packaging: 'Box / Interior',
+        media_main: 'Full Board',
+        media_pieces: 'Pieces Detail',
+        media_box: 'Box & Interior',
+        media_video: 'Video Preview',
+        media_playing: 'Playing Preview',
+        media_paused: 'Paused',
+        media_hint: 'Tap thumbnails or arrows to view all angles & video',
+        modal_add_bag: 'Add to Bag',
+        modal_sold_out: 'Currently Sold Out',
+        modal_ig: 'Order via Instagram DM',
+        modal_tt: 'Order via TikTok',
+        custom_eyebrow: 'TAILORED FOR YOU',
+        custom_title: 'Custom Pre-Order',
+        custom_subtitle: 'Choose your preferred material, board size, and gift wrapping — we will copy your request ready to send in one tap.',
+        custom_label_material: 'Board Style / Material',
+        custom_label_size: 'Preferred Size',
+        custom_label_packaging: 'Gift Packaging / Engraving',
+        custom_label_notes: 'Additional Notes (Optional)',
+        custom_preview_label: 'Message Preview',
+        custom_btn_ig: 'Copy & Send via Instagram',
+        custom_btn_tt: 'Copy & Send via TikTok',
+        socials_eyebrow: 'CONNECT WITH US',
+        socials_title: 'Socials & Direct Order',
+        socials_subtitle: 'Follow our official pages for daily in-stock drops, unboxing videos, and fast DM ordering.',
+        social_ig_desc: 'Browse 565+ posts, daily in-stock highlights, customer feedback, and DM to order directly.',
+        social_ig_btn: 'Open Instagram',
+        social_tt_desc: 'Watch close-up chess board showcases, unboxing clips, and packaging videos before you buy.',
+        social_tt_btn: 'Open TikTok',
+        social_more_title: 'Telegram / Direct Line',
+        social_more_handle: 'Ready to Connect',
+        social_more_desc: 'Space reserved for your Telegram link, Facebook Page, or store hotline number anytime you want to add it.',
+        social_more_btn: 'Copy Store Handle',
+        footer_note: 'Luxury Chess Sets • In-Stock & Pre-Order • Phnom Penh & Provinces',
+        bag_title: 'Your Order Bag',
+        bag_subtitle: 'Save directly to My Orders or copy for DM',
+        bag_total: 'Estimated Total',
+        bag_place_order: 'Place Order Online (Save to My Orders)',
+        bag_checkout_ig: 'Instagram DM',
+        bag_checkout_tt: 'TikTok DM',
+        bag_empty: 'Your order bag is empty.',
+        bag_browse: 'Browse Shop',
+        toast_added: 'Added to your Order Bag!',
+        toast_copied_ig: 'Order message copied! Opening Instagram...',
+        toast_copied_tt: 'Order message copied! Opening TikTok...',
+        toast_handle_copied: 'Copied @modern_furniture888!',
+        toast_bag_empty: 'Please add a chess set to your bag first.',
+        toast_login_required: 'Please sign in with Google first to place & track orders.',
+        toast_order_placed: 'Order placed! Redirecting to My Orders...',
+        toast_access_denied: 'Access denied. Redirecting to home page.',
+      },
+      kh: {
+        nav_shop: 'ទំនិញ',
+        nav_custom: 'កម្ម៉ង់ពិសេស',
+        nav_socials: 'ទំនាក់ទំនង',
+        nav_bag: 'កន្ត្រក',
+        nav_my_orders: 'ការកម្ម៉ង់របស់ខ្ញុំ',
+        auth_login: 'ចូលដោយប្រើ Google',
+        auth_login_short: 'ចូលគណនី',
+        auth_signout: 'ចាកចេញ',
+        orders_eyebrow: 'គណនីអតិថិជន',
+        orders_title: 'ការកម្ម៉ង់របស់ខ្ញុំ (My Orders)',
+        orders_empty: 'អ្នកមិនទាន់មានការកម្ម៉ង់តាមអនឡាញនៅឡើយទេ។',
+        btn_back_shop: '← ត្រឡប់ទៅហាង',
+        hero_badge: 'មានក្នុងស្តុក និងទទួលកម្ម៉ង់ទុកមុន',
+        hero_title: 'ក្តារអុកប្រណីត និងឈុតអុកពិសេស',
+        hero_subtitle: 'ឈុតអុកឈើ ថ្មម៉ាប និងអុកសម្រាប់ធ្វើដំណើរគុណភាពខ្ពស់ ជាមួយការវេចខ្ចប់ជាអំណោយយ៉ាងប្រណីត — មានស្រាប់ក្នុងស្តុក និងទទួលកម្ម៉ង់តាមចិត្ត។',
+        hero_cta_primary: 'មើលទំនិញក្នុងស្តុក',
+        hero_cta_secondary: 'កម្ម៉ង់ធ្វើតាមចិត្ត',
+        trust_1: 'មានក្នុងស្តុក & កម្ម៉ង់ទុកមុន',
+        trust_2: 'វេចខ្ចប់អំណោយប្រណីត',
+        trust_3: 'ដឹកជញ្ជូនទូទាំងប្រទេស',
+        shop_eyebrow: 'ផលិតផលសម្រិតសម្រាំង',
+        shop_title: 'ឈុតក្តារអុកទាំងអស់',
+        shop_subtitle: 'ចុចលើឈុតអុកនីមួយៗ ដើម្បីមើលរូបភាពគ្រប់ជ្រុង វីដេអូ និងទំហំលម្អិត។',
+        filter_all: 'ទាំងអស់',
+        filter_in_stock: 'មានក្នុងស្តុក',
+        filter_pre_order: 'កម្ម៉ង់ទុកមុន',
+        filter_sold_out: 'អស់ស្តុក',
+        badge_in_stock: 'មានក្នុងស្តុក',
+        badge_pre_order: 'កម្ម៉ង់ទុកមុន',
+        badge_sold_out: 'អស់ស្តុក',
+        btn_view_details: 'មើលលម្អិត',
+        spec_title: 'ព័ត៌មានលម្អិត និងទំហំ (Parameters)',
+        spec_size: 'ទំហំក្តារ',
+        spec_king: 'កម្ពស់កូនស្តេច',
+        spec_material: 'សម្ភារៈ',
+        spec_packaging: 'ប្រអប់ / ខាងក្នុង',
+        media_main: 'រូបក្តារពេញ',
+        media_pieces: 'លម្អិតកូនអុក',
+        media_box: 'ប្រអប់ និងខាងក្នុង',
+        media_video: 'វីដេអូបង្ហាញ',
+        media_playing: 'កំពុងលេងវីដេអូ',
+        media_paused: 'ផ្អាក',
+        media_hint: 'ចុចលើរូបតូចៗ ឬសញ្ញាព្រួញ ដើម្បីមើលគ្រប់ជ្រុង និងវីដេអូ',
+        modal_add_bag: 'ដាក់ចូលកន្ត្រក',
+        modal_sold_out: 'អស់ស្តុកបណ្ដោះអាសន្ន',
+        modal_ig: 'កម្ម៉ង់តាម Instagram DM',
+        modal_tt: 'កម្ម៉ង់តាម TikTok',
+        custom_eyebrow: 'រចនាតាមតម្រូវការ',
+        custom_title: 'កម្ម៉ង់ឈុតពិសេស (Custom Order)',
+        custom_subtitle: 'ជ្រើសរើសប្រភេទឈើ ទំហំ និងការវេចខ្ចប់ដែលអ្នកចង់បាន រួចចុចប៊ូតុងដើម្បីផ្ញើសារកម្ម៉ង់ភ្លាមៗ។',
+        custom_label_material: 'ប្រភេទក្តារ / សម្ភារៈ',
+        custom_label_size: 'ទំហំដែលចង់បាន',
+        custom_label_packaging: 'ការវេចខ្ចប់ / ឆ្លាក់ឈ្មោះ',
+        custom_label_notes: 'កំណត់ចំណាំបន្ថែម (បើមាន)',
+        custom_preview_label: 'គំរូសារដែលត្រូវផ្ញើ',
+        custom_btn_ig: 'ចម្លង និងផ្ញើតាម Instagram',
+        custom_btn_tt: 'ចម្លង និងផ្ញើតាម TikTok',
+        socials_eyebrow: 'ទំនាក់ទំនងហាង',
+        socials_title: 'បណ្ដាញសង្គម និងការកម្ម៉ង់',
+        socials_subtitle: 'តាមដានផេកផ្លូវការរបស់យើង ដើម្បីមើលទំនិញចូលថ្មី វីដេអូបើកប្រអប់ និងឆាតកម្ម៉ង់បានលឿន។',
+        social_ig_desc: 'មើលរូបភាពទំនិញជាង ៥៦៥ ផុស ទំនិញក្នុងស្តុក និង Feedback ពីអតិថិជនពិត។',
+        social_ig_btn: 'បើក Instagram',
+        social_tt_desc: 'ទស្សនាវីដេអូបង្ហាញក្តារអុកច្បាស់ៗ និងការវេចខ្ចប់មុនពេលសម្រេចចិត្តទិញ។',
+        social_tt_btn: 'បើក TikTok',
+        social_more_title: 'Telegram / លេខទូរស័ព្ទ',
+        social_more_handle: 'អាចភ្ជាប់បន្ថែមបាន',
+        social_more_desc: 'កន្លែងត្រៀមសម្រាប់ដាក់ Link Telegram ផេក Facebook ឬលេខទូរស័ព្ទហាងពេលត្រូវការ។',
+        social_more_btn: 'ចម្លងឈ្មោះហាង',
+        footer_note: 'ឈុតក្តារអុកប្រណីត • មានក្នុងស្តុក និងកម្ម៉ង់ទុកមុន • ភ្នំពេញ និងតាមខេត្ត',
+        bag_title: 'កន្ត្រកកម្ម៉ង់របស់អ្នក',
+        bag_subtitle: 'រក្សាទុកក្នុងគណនី ឬចម្លងផ្ញើចូលឆាត',
+        bag_total: 'តម្លៃសរុបប៉ាន់ស្មាន',
+        bag_place_order: 'បញ្ជាទិញតាមអនឡាញ (រក្សាទុកក្នុង My Orders)',
+        bag_checkout_ig: 'Instagram DM',
+        bag_checkout_tt: 'TikTok DM',
+        bag_empty: 'មិនទាន់មានទំនិញក្នុងកន្ត្រកនៅឡើយទេ។',
+        bag_browse: 'ទៅមើលទំនិញ',
+        toast_added: 'បានដាក់ចូលកន្ត្រករួចរាល់!',
+        toast_copied_ig: 'បានចម្លងសារកម្ម៉ង់! កំពុងបើក Instagram...',
+        toast_copied_tt: 'បានចម្លងសារកម្ម៉ង់! កំពុងបើក TikTok...',
+        toast_handle_copied: 'បានចម្លង @modern_furniture888!',
+        toast_bag_empty: 'សូមជ្រើសរើសឈុតអុកដាក់ចូលកន្ត្រកជាមុនសិន។',
+        toast_login_required: 'សូមចូលគណនី Google ជាមុនសិនដើម្បីកម្ម៉ង់ និងតាមដាន។',
+        toast_order_placed: 'បានបញ្ជាទិញជោគជ័យ! កំពុងបើក My Orders...',
+        toast_access_denied: 'បដិសេធការចូលប្រើ! កំពុងត្រឡប់ទៅទំព័រដើម។',
+      },
+    };
+
+    /* ==================== STATE ==================== */
+    let PRODUCTS = [...DEFAULT_PRODUCTS];
+    let ALL_ORDERS = [];
+    let currentUser = null;
+    let db = null;
+    let auth = null;
+    let unsubProducts = null;
+    let unsubOrders = null;
+    let unsubSettings = null;
+    let pendingConfirmFn = null;
+
+    let currentLang = 'en';
+    let currentFilter = 'all';
+    let activeModalId = null;
+    let activeMediaIndex = 0;
+    let isVideoPlaying = true;
+    let touchStartX = 0;
+    let bag = [];
+    let toastTimer = null;
+    let currentRoute = '/';
+
+    /* ==================== UTILITIES ==================== */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const text = document.getElementById('toast-text');
+      if (!toast || !text) return;
+      text.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    function copyTextSafe(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        console.error('Copy failed:', err);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function getStatusBadge(status) {
+      const t = I18N[currentLang];
+      if (status === 'in_stock') {
+        return `<span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-emerald-950/90 border border-emerald-500/40 text-emerald-300">${t.badge_in_stock}</span>`;
+      }
+      if (status === 'pre_order') {
+        return `<span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-amber-950/90 border border-gold/50 text-goldLight">${t.badge_pre_order}</span>`;
+      }
+      return `<span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-zinc-900 border border-zinc-600/60 text-zinc-400">${t.badge_sold_out}</span>`;
+    }
+
+    /* ==================== BESPOKE INLINE SVG CHESS ARTWORK ==================== */
+    function renderProductArtwork(product, preset = 'board', animateVideo = false) {
+      const p = product.palette || { bg: '#23171B', frame: '#4E2F1B', light: '#EFE3CB', dark: '#5E3921', accent: '#C9A84C' };
+      const loc = product[currentLang] || product.en;
+
+      if (preset === 'pieces') {
+        return `
+          <svg viewBox="0 0 400 260" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="260" fill="${p.bg}" />
+            <ellipse cx="200" cy="212" rx="140" ry="22" fill="rgba(0,0,0,0.45)" />
+            <g transform="translate(95, 58)">
+              <path d="M40 18v12M34 24h12M28 38h24l-3 14H31l-3-14zM30 52h20l6 62H24l6-62zM18 114h44v10H18v-10zM14 124h52v10H14v-10z" fill="${p.light}" stroke="${p.accent}" stroke-width="2"/>
+            </g>
+            <g transform="translate(168, 42)">
+              <path d="M32 10v14M25 17h14M18 32h28l-4 16H22l-4-16zM21 48h22l7 76H14l7-76zM10 124h44v11H10v-11zM6 135h52v11H6v-11z" fill="#E5C97B" stroke="#09090B" stroke-width="1.5"/>
+            </g>
+            <g transform="translate(238, 68)">
+              <path d="M22 106c2-15 8-24 14-31-7 2-13 0-17-4 2-10 9-19 19-23l4-7 7 5c10 7 15 19 12 34-2 10-5 17-5 26H22zM14 106h48v10H14v-10zM10 116h56v10H10v-10z" fill="${p.dark}" stroke="${p.accent}" stroke-width="1.8"/>
+            </g>
+            <text x="200" y="242" text-anchor="middle" fill="#E5C97B" font-size="11" font-family="Inter, sans-serif" letter-spacing="2">KING HEIGHT: ${loc.king}</text>
+          </svg>
+        `;
+      }
+
+      if (preset === 'box') {
+        return `
+          <svg viewBox="0 0 400 260" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="260" fill="${p.bg}" />
+            <rect x="52" y="42" width="296" height="164" rx="14" fill="${p.frame}" stroke="#C9A84C" stroke-width="2" />
+            <rect x="68" y="58" width="264" height="132" rx="8" fill="${p.accent}" opacity="0.28" stroke="#E5C97B" stroke-width="1" stroke-dasharray="4 4" />
+            <g fill="${p.light}" opacity="0.9">
+              <rect x="86" y="76" width="24" height="44" rx="6" />
+              <rect x="122" y="76" width="24" height="44" rx="6" />
+              <rect x="158" y="76" width="24" height="44" rx="6" />
+              <rect x="194" y="76" width="24" height="44" rx="6" />
+              <rect x="230" y="76" width="24" height="44" rx="6" />
+              <rect x="266" y="76" width="24" height="44" rx="6" />
+            </g>
+            <g fill="${p.dark}" stroke="#C9A84C" stroke-width="1">
+              <rect x="86" y="132" width="24" height="40" rx="6" />
+              <rect x="122" y="132" width="24" height="40" rx="6" />
+              <rect x="158" y="132" width="24" height="40" rx="6" />
+              <rect x="194" y="132" width="24" height="40" rx="6" />
+              <rect x="230" y="132" width="24" height="40" rx="6" />
+              <rect x="266" y="132" width="24" height="40" rx="6" />
+            </g>
+            <rect x="184" y="198" width="32" height="10" rx="3" fill="#E5C97B" />
+            <text x="200" y="238" text-anchor="middle" fill="#E5C97B" font-size="11" font-family="Inter, sans-serif" letter-spacing="1.5">${loc.size} • ${loc.packaging}</text>
+          </svg>
+        `;
+      }
+
+      if (preset === 'video') {
+        return `
+          <svg viewBox="0 0 400 260" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="260" fill="${p.bg}" />
+            <g class="${animateVideo ? (isVideoPlaying ? 'video-animate' : 'video-animate video-paused') : ''}">
+              <polygon points="200,38 334,116 200,194 66,116" fill="${p.frame}" stroke="#E5C97B" stroke-width="2" />
+              <polygon points="200,52 312,116 200,180 88,116" fill="${p.light}" />
+              <polygon points="200,52 256,84 200,116 144,84" fill="${p.dark}" />
+              <polygon points="200,116 256,148 200,180 144,148" fill="${p.dark}" />
+              <circle cx="200" cy="108" r="14" fill="#E5C97B" />
+              <rect x="193" y="114" width="14" height="26" rx="4" fill="#E5C97B" />
+            </g>
+            <rect x="16" y="16" width="108" height="24" rx="12" fill="rgba(9,9,11,0.75)" stroke="#C9A84C" stroke-width="1" />
+            <circle cx="30" cy="28" r="4" fill="${isVideoPlaying ? '#EF4444' : '#A1A1AA'}" />
+            <text x="42" y="32" fill="#F5F5F0" font-size="10" font-family="Inter, sans-serif">360° PREVIEW</text>
+          </svg>
+        `;
+      }
+
+      // Default: Full Board Isometric View
+      return `
+        <svg viewBox="0 0 400 260" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="260" fill="${p.bg}" />
+          <ellipse cx="200" cy="198" rx="146" ry="34" fill="rgba(0,0,0,0.45)" />
+          <polygon points="200,44 338,124 200,204 62,124" fill="${p.frame}" stroke="#C9A84C" stroke-width="2" />
+          <polygon points="200,56 316,124 200,192 84,124" fill="${p.light}" />
+          <polygon points="200,56 258,90 200,124 142,90" fill="${p.dark}" />
+          <polygon points="200,124 258,158 200,192 142,158" fill="${p.dark}" />
+          <polygon points="142,90 200,124 142,158 84,124" fill="${p.light}" />
+          <polygon points="258,90 316,124 258,158 200,124" fill="${p.light}" />
+          <g transform="translate(184, 72)">
+            <path d="M16 4v8M12 8h8M9 16h14l-2 9H11l-2-9zM10 25h12l4 32H6l4-32zM4 57h24v6H4v-6z" fill="#E5C97B" stroke="#09090B" stroke-width="1"/>
+          </g>
+          <g transform="translate(132, 98)">
+            <circle cx="12" cy="12" r="6" fill="${p.light}" stroke="#09090B" stroke-width="1"/>
+            <path d="M7 20h10l3 22H4l3-22z" fill="${p.light}" stroke="#09090B" stroke-width="1"/>
+          </g>
+          <g transform="translate(240, 102)">
+            <circle cx="12" cy="12" r="6" fill="${p.dark}" stroke="#E5C97B" stroke-width="1"/>
+            <path d="M7 20h10l3 22H4l3-22z" fill="${p.dark}" stroke="#E5C97B" stroke-width="1"/>
+          </g>
+        </svg>
+      `;
+    }
+
+    /* ==================== ADMIN CHECK & ROUTING ==================== */
+    function isAdminUser(user) {
+      if (!user || !user.email) return false;
+      return APP_CONFIG.ADMIN_EMAILS.map((e) => e.toLowerCase().trim()).includes(user.email.toLowerCase().trim());
+    }
+
+    function isGoogleSignedIn(user) {
+      return Boolean(user && !user.isAnonymous && user.email);
+    }
+
+    function getRequestedRoute() {
+      const path = window.location.pathname;
+      const hash = window.location.hash;
+      if (path === '/admin' || path.endsWith('/admin') || hash === '#/admin') return '/admin';
+      if (path === '/my-orders' || path.endsWith('/my-orders') || hash === '#/my-orders') return '/my-orders';
+      return '/';
+    }
+
+    function navigateTo(route) {
+      if (route === '/admin' && !isAdminUser(currentUser)) {
+        showToast(I18N[currentLang].toast_access_denied);
+        route = '/';
+      }
+      if (route === '/my-orders' && !isGoogleSignedIn(currentUser)) {
+        showToast(I18N[currentLang].toast_login_required);
+        route = '/';
+      }
+
+      currentRoute = route;
+      try {
+        if (window.location.protocol !== 'file:' && !window.location.href.includes('srcdoc')) {
+          window.history.pushState({}, '', route === '/' ? '/' : route);
+        } else {
+          window.location.hash = route === '/' ? '' : `#${route}`;
+        }
+      } catch (_) {
+        window.location.hash = route === '/' ? '' : `#${route}`;
+      }
+
+      renderActiveRoute();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goToSection(event, sectionId) {
+      if (event) event.preventDefault();
+
+      if (currentRoute !== '/') {
+        currentRoute = '/';
+        try {
+          if (window.location.protocol !== 'file:' && !window.location.href.includes('srcdoc')) {
+            window.history.pushState({}, '', '/');
+          } else {
+            window.location.hash = '';
+          }
+        } catch (_) {
+          window.location.hash = '';
+        }
+        renderActiveRoute();
+      }
+
+      if (!sectionId || sectionId === 'top') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      requestAnimationFrame(() => {
+        const target = document.getElementById(sectionId);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    }
+
+    function renderActiveRoute() {
+      const storeView = document.getElementById('storefront-view');
+      const ordersView = document.getElementById('my-orders-view');
+      const adminView = document.getElementById('admin-view');
+
+      storeView.classList.add('hidden');
+      ordersView.classList.add('hidden');
+      adminView.classList.add('hidden');
+
+      if (currentRoute === '/admin') {
+        if (!isAdminUser(currentUser)) {
+          showToast(I18N[currentLang].toast_access_denied);
+          currentRoute = '/';
+          storeView.classList.remove('hidden');
+          return;
+        }
+        adminView.classList.remove('hidden');
+        renderAdminDashboard();
+      } else if (currentRoute === '/my-orders') {
+        if (!isGoogleSignedIn(currentUser)) {
+          showToast(I18N[currentLang].toast_login_required);
+          currentRoute = '/';
+          storeView.classList.remove('hidden');
+          return;
+        }
+        ordersView.classList.remove('hidden');
+        renderMyOrders();
+      } else {
+        storeView.classList.remove('hidden');
+      }
+    }
+
+    /* ==================== STORE PROFILE & LOGO ==================== */
+    function getDefaultLogoSvg() {
+      return `
+        <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#0D0D10" stroke="#C9A84C" stroke-width="1.5" />
+          <path d="M16 42C11 33 12 22 19 15" stroke="#E5C97B" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M48 42C53 33 52 22 45 15" stroke="#E5C97B" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="14" cy="28" r="1.8" fill="#C9A84C" />
+          <circle cx="16" cy="21" r="1.8" fill="#C9A84C" />
+          <circle cx="50" cy="28" r="1.8" fill="#C9A84C" />
+          <circle cx="48" cy="21" r="1.8" fill="#C9A84C" />
+          <text x="32" y="38" text-anchor="middle" fill="#E5C97B" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="700">M</text>
+        </svg>
+      `;
+    }
+
+    function applyStoreProfile() {
+      const logoMarkup = STORE_PROFILE.logoUrl
+        ? `<img src="${STORE_PROFILE.logoUrl}" alt="${STORE_PROFILE.name}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = window.getDefaultLogoSvg()" />`
+        : getDefaultLogoSvg();
+
+      const navLogo = document.getElementById('nav-store-logo');
+      const bannerLogo = document.getElementById('banner-store-logo');
+      if (navLogo) navLogo.innerHTML = logoMarkup;
+      if (bannerLogo) bannerLogo.innerHTML = logoMarkup;
+
+      const navName = document.getElementById('nav-store-name');
+      const navHandle = document.getElementById('nav-store-handle');
+      const bannerTitle = document.getElementById('banner-store-title');
+      const bannerHandle = document.getElementById('banner-store-handle');
+      const bannerDesc = document.getElementById('banner-store-desc');
+
+      if (navName) navName.textContent = (STORE_PROFILE.name || 'MODERN FURNITURE').toUpperCase();
+      if (navHandle) navHandle.textContent = STORE_PROFILE.handle || '@modern_furniture888';
+      if (bannerTitle) bannerTitle.textContent = STORE_PROFILE.name || 'Modern Furniture';
+      if (bannerHandle) bannerHandle.textContent = STORE_PROFILE.handle || '@modern_furniture888';
+      if (bannerDesc) {
+        bannerDesc.textContent = currentLang === 'kh'
+          ? (STORE_PROFILE.descKh || STORE_PROFILE.descEn)
+          : (STORE_PROFILE.descEn || STORE_PROFILE.descKh);
+      }
+
+      const igLink = document.getElementById('social-ig-link');
+      const ttLink = document.getElementById('social-tt-link');
+      if (igLink && STORE_PROFILE.instagramUrl) igLink.href = STORE_PROFILE.instagramUrl;
+      if (ttLink && STORE_PROFILE.tiktokUrl) ttLink.href = STORE_PROFILE.tiktokUrl;
+    }
+
+    /* ==================== AUTHENTICATION (GOOGLE LOGIN) ==================== */
+    function renderAuthControls() {
+      const container = document.getElementById('auth-controls');
+      const mobileOrdersBtn = document.getElementById('mobile-my-orders-btn');
+      const t = I18N[currentLang];
+      if (!container) return;
+
+      if (isGoogleSignedIn(currentUser)) {
+        if (mobileOrdersBtn) mobileOrdersBtn.classList.remove('hidden');
+        const initial = (currentUser.displayName || currentUser.email || 'U').charAt(0).toUpperCase();
+        container.innerHTML = `
+          <button
+            onclick="navigateTo('/my-orders')"
+            class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-semibold border border-gold/45 bg-card/90 text-goldLight hover:border-gold transition-colors cursor-pointer"
+          >
+            ${t.nav_my_orders}
+          </button>
+          <button
+            onclick="handleSignOut()"
+            title="${currentUser.email}"
+            class="inline-flex items-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold border border-gold/30 bg-card text-ivory hover:border-gold transition-colors cursor-pointer"
+          >
+            ${
+              currentUser.photoURL
+                ? `<img src="${currentUser.photoURL}" alt="" class="w-5 h-5 rounded-full object-cover" />`
+                : `<span class="w-5 h-5 rounded-full bg-gold text-obsidian text-[10px] font-bold flex items-center justify-center">${initial}</span>`
+            }
+            <span class="hidden lg:inline">${t.auth_signout}</span>
+          </button>
+        `;
+      } else {
+        if (mobileOrdersBtn) mobileOrdersBtn.classList.add('hidden');
+        container.innerHTML = `
+          <button
+            onclick="handleGoogleSignIn()"
+            class="inline-flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-full text-xs font-semibold bg-white text-zinc-900 hover:bg-zinc-100 transition-colors cursor-pointer shadow-sm"
+          >
+            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.8c2.2-2.1 3.6-5.1 3.6-8.8z"/>
+              <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.8-3c-1.1.7-2.5 1.2-4.2 1.2-3.2 0-5.9-2.2-6.9-5.1H1.2v3.1C3.2 21.3 7.3 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.1 14.1c-.2-.7-.4-1.4-.4-2.1s.1-1.4.4-2.1V6.8H1.2C.4 8.4 0 10.1 0 12s.4 3.6 1.2 5.2l3.9-3.1z"/>
+              <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.2 2.7 1.2 6.8l3.9 3.1c1-2.9 3.7-5.1 6.9-5.1z"/>
+            </svg>
+            <span class="hidden sm:inline">${t.auth_login}</span>
+            <span class="sm:hidden">${t.auth_login_short}</span>
+          </button>
+        `;
+      }
+    }
+
+    async function handleGoogleSignIn() {
+      if (!auth) {
+        showToast('Connect your Firebase config in APP_CONFIG to enable Google Login.');
+        return;
+      }
+      const provider = new GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: 'select_account' });
+      try {
+        await signInWithPopup(auth, provider);
+        showToast('Signed in with Google!');
+      } catch (err) {
+        if (err.code === 'auth/popup-blocked' || err.code === 'auth/operation-not-supported-in-this-environment') {
+          const isInPreviewFrame = window.self !== window.top;
+          if (isInPreviewFrame) {
+            showToast('Popups are blocked inside this preview box. Allow popups or test on your live Netlify/Vercel link.');
+            return;
+          }
+          try {
+            showToast('Redirecting to Google Sign-In...');
+            await signInWithRedirect(auth, provider);
+          } catch (redirectErr) {
+            showToast('Google Sign-In failed. Check Authorized Domains in Firebase Console.');
+          }
+        } else if (err.code === 'auth/popup-closed-by-user') {
+          showToast('Sign-in cancelled.');
+        } else {
+          showToast(`Google Sign-In error: ${err.code || 'check Firebase Auth settings'}`);
+        }
+      }
+    }
+
+    async function handleSignOut() {
+      if (!auth) return;
+      try {
+        await signOut(auth);
+        if (currentRoute === '/admin' || currentRoute === '/my-orders') {
+          navigateTo('/');
+        }
+        showToast('Signed out.');
+      } catch (err) {
+        console.error('Sign out error:', err);
+      }
+    }
+
+    /* ==================== LANGUAGE & MOBILE MENU ==================== */
+    function applyLanguage() {
+      const t = I18N[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+      const langBtn = document.getElementById('lang-toggle-btn');
+      if (langBtn) langBtn.textContent = currentLang === 'en' ? 'EN / ខ្មែរ' : 'ខ្មែរ / EN';
+
+      applyStoreProfile();
+      renderAuthControls();
+      renderFilterTabs();
+      renderProducts();
+      renderBag();
+      updateCustomPreview();
+      if (activeModalId) renderModalContent();
+      if (currentRoute === '/my-orders') renderMyOrders();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'kh' : 'en';
+      applyLanguage();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.add('hidden');
+    }
+
+    /* ==================== SHOP FILTER & PRODUCT GRID ==================== */
+    function renderFilterTabs() {
+      const container = document.getElementById('filter-tabs');
+      if (!container) return;
+      const t = I18N[currentLang];
+      const tabs = [
+        { key: 'all', label: t.filter_all, count: PRODUCTS.length },
+        { key: 'in_stock', label: t.filter_in_stock, count: PRODUCTS.filter((p) => p.status === 'in_stock').length },
+        { key: 'pre_order', label: t.filter_pre_order, count: PRODUCTS.filter((p) => p.status === 'pre_order').length },
+        { key: 'sold_out', label: t.filter_sold_out, count: PRODUCTS.filter((p) => p.status === 'sold_out').length },
+      ];
+
+      container.innerHTML = tabs
+        .map((tab) => {
+          const active = currentFilter === tab.key;
+          return `
+            <button
+              onclick="setFilter('${tab.key}')"
+              class="px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer ${
+                active
+                  ? 'btn-gold'
+                  : 'bg-card/85 border border-gold/25 text-ivory/85 hover:border-gold hover:text-goldLight'
+              }"
+            >
+              ${tab.label} <span class="opacity-70 ml-1">(${tab.count})</span>
+            </button>
+          `;
+        })
+        .join('');
+    }
+
+    function setFilter(filterKey) {
+      currentFilter = filterKey;
+      renderFilterTabs();
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      if (!grid) return;
+      const t = I18N[currentLang];
+      const filtered = currentFilter === 'all' ? PRODUCTS : PRODUCTS.filter((p) => p.status === currentFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full glass-card rounded-3xl p-10 text-center text-sm text-muted">
+            No chess sets found in this category.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map((product) => {
+          const loc = product[currentLang] || product.en;
+          const visual = product.imageUrl
+            ? `<img src="${product.imageUrl}" alt="${loc.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />`
+            : renderProductArtwork(product, 'board');
+
+          return `
+            <article
+              onclick="openModal('${product.id}')"
+              class="glass-card rounded-3xl overflow-hidden flex flex-col justify-between group cursor-pointer transition-all duration-300 hover:-translate-y-1"
+            >
+              <div>
+                <div class="relative h-52 overflow-hidden bg-obsidian border-b border-gold/15">
+                  ${visual}
+                  <div class="absolute top-3 left-3">${getStatusBadge(product.status)}</div>
+                  <div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-obsidian/80 border border-gold/30 text-[10px] text-goldLight font-medium">
+                    4 Views • Video
+                  </div>
+                </div>
+                <div class="p-5">
+                  <div class="flex items-start justify-between gap-3">
+                    <h3 class="font-serif text-lg font-bold text-ivory group-hover:text-goldLight transition-colors leading-snug">
+                      ${loc.name}
+                    </h3>
+                    <span class="font-serif text-xl font-bold text-gold shrink-0">$${product.price}</span>
+                  </div>
+                  <p class="mt-2 text-xs text-muted leading-relaxed line-clamp-2">${loc.summary}</p>
+                </div>
+              </div>
+              <div class="px-5 pb-5">
+                <button
+                  type="button"
+                  class="w-full py-2.5 rounded-full border border-gold/40 bg-obsidian/80 group-hover:bg-gold group-hover:text-obsidian text-ivory text-xs font-semibold transition-colors cursor-pointer"
+                >
+                  ${t.btn_view_details}
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    /* ==================== MULTI-PHOTO & VIDEO PRODUCT MODAL ==================== */
+    function getProductMediaList(product) {
+      if (Array.isArray(product.media) && product.media.length > 0) {
+        return product.media;
+      }
+      return [
+        { type: 'image', preset: 'board', url: product.imageUrl || '', labelKey: 'media_main' },
+        { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+        { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+        { type: 'video', preset: 'video', url: product.videoUrl || '', labelKey: 'media_video' },
+      ];
+    }
+
+    function openModal(productId) {
+      activeModalId = productId;
+      activeMediaIndex = 0;
+      isVideoPlaying = true;
+      renderModalContent();
+      const modal = document.getElementById('product-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeModalId = null;
+      document.body.style.overflow = '';
+    }
+
+    function setModalMedia(index) {
+      const product = PRODUCTS.find((p) => p.id === activeModalId);
+      if (!product) return;
+      const mediaList = getProductMediaList(product);
+      activeMediaIndex = (index + mediaList.length) % mediaList.length;
+      renderModalContent();
+    }
+
+    function prevModalMedia() {
+      setModalMedia(activeMediaIndex - 1);
+    }
+
+    function nextModalMedia() {
+      setModalMedia(activeMediaIndex + 1);
+    }
+
+    function toggleVideoPlay() {
+      const videoEl = document.getElementById('modal-real-video');
+      if (videoEl) {
+        if (videoEl.paused) {
+          videoEl.play();
+          isVideoPlaying = true;
+        } else {
+          videoEl.pause();
+          isVideoPlaying = false;
+        }
+      } else {
+        isVideoPlaying = !isVideoPlaying;
+      }
+      renderModalContent();
+    }
+
+    function renderModalContent() {
+      const content = document.getElementById('product-modal-content');
+      const product = PRODUCTS.find((p) => p.id === activeModalId);
+      if (!content || !product) return;
+
+      const t = I18N[currentLang];
+      const loc = product[currentLang] || product.en;
+      const mediaList = getProductMediaList(product);
+      const currentMedia = mediaList[activeMediaIndex] || mediaList[0];
+
+      let mainStage = '';
+      if (currentMedia.type === 'video' && currentMedia.url) {
+        mainStage = `
+          <video id="modal-real-video" src="${currentMedia.url}" controls autoplay loop playsinline class="w-full h-full object-cover"></video>
+        `;
+      } else if (currentMedia.url) {
+        mainStage = `<img src="${currentMedia.url}" alt="${loc.name}" class="w-full h-full object-cover" />`;
+      } else {
+        mainStage = renderProductArtwork(product, currentMedia.preset || 'board', currentMedia.type === 'video');
+      }
+
+      const thumbsHtml = mediaList
+        .map((item, idx) => {
+          const isSelected = idx === activeMediaIndex;
+          const label = t[item.labelKey] || item.labelKey;
+          const thumbPreview = item.url && item.type === 'image'
+            ? `<img src="${item.url}" alt="${label}" class="w-full h-full object-cover" />`
+            : renderProductArtwork(product, item.preset || 'board', false);
+
+          return `
+            <button
+              type="button"
+              onclick="setModalMedia(${idx})"
+              class="relative rounded-xl overflow-hidden border-2 transition-all cursor-pointer text-left ${
+                isSelected ? 'border-gold shadow-[0_0_16px_-4px_rgba(201,168,76,0.7)]' : 'border-gold/20 opacity-75 hover:opacity-100'
+              }"
+            >
+              <div class="h-14 sm:h-16 bg-obsidian">${thumbPreview}</div>
+              <div class="px-1.5 py-1 bg-obsidian/95 text-[10px] text-center font-medium text-ivory truncate">
+                ${item.type === 'video' ? '▶ ' : ''}${label}
+              </div>
+            </button>
+          `;
+        })
+        .join('');
+
+      content.innerHTML = `
+        <button
+          onclick="closeModal()"
+          class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-obsidian/90 border border-gold/40 text-ivory hover:border-gold flex items-center justify-center cursor-pointer"
+          aria-label="Close details"
+        >✕</button>
+
+        <!-- Multi-Media Stage -->
+        <div
+          id="modal-media-stage"
+          class="relative h-60 sm:h-72 rounded-2xl overflow-hidden border border-gold/25 bg-obsidian mb-3 select-none"
+        >
+          ${mainStage}
+
+          <!-- Prev / Next Arrows -->
+          <button
+            onclick="prevModalMedia()"
+            class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-obsidian/80 border border-gold/40 text-ivory hover:bg-gold hover:text-obsidian flex items-center justify-center transition-colors cursor-pointer"
+            aria-label="Previous view"
+          >‹</button>
+          <button
+            onclick="nextModalMedia()"
+            class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-obsidian/80 border border-gold/40 text-ivory hover:bg-gold hover:text-obsidian flex items-center justify-center transition-colors cursor-pointer"
+            aria-label="Next view"
+          >›</button>
+
+          ${
+            currentMedia.type === 'video' && !currentMedia.url
+              ? `<button onclick="toggleVideoPlay()" class="absolute bottom-3 left-3 px-3.5 py-1.5 rounded-full bg-obsidian/85 border border-gold/50 text-goldLight text-[11px] font-semibold cursor-pointer">
+                  ${isVideoPlaying ? '❚❚ ' + t.media_playing : '▶ ' + t.media_paused}
+                 </button>`
+              : ''
+          }
+          <div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-obsidian/80 border border-gold/30 text-[10px] text-ivory">
+            ${activeMediaIndex + 1} / ${mediaList.length}
+          </div>
+        </div>
+
+        <!-- Thumbnails -->
+        <div class="grid grid-cols-4 gap-2 mb-2">${thumbsHtml}</div>
+        <p class="text-[11px] text-muted text-center mb-5">${t.media_hint}</p>
+
+        <!-- Product Info -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          ${getStatusBadge(product.status)}
+          <span class="font-serif text-3xl font-bold text-gold">$${product.price}</span>
+        </div>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">${loc.name}</h3>
+        <p class="mt-2 text-xs sm:text-sm text-muted leading-relaxed">${loc.desc}</p>
+
+        <!-- Chess Box Parameters -->
+        <div class="mt-5">
+          <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-2.5">${t.spec_title}</div>
+          <div class="grid grid-cols-2 gap-2.5 text-xs">
+            <div class="rounded-2xl bg-obsidian/90 border border-gold/20 p-3">
+              <div class="text-[10px] text-muted">${t.spec_size}</div>
+              <div class="font-semibold text-ivory mt-0.5">${loc.size}</div>
+            </div>
+            <div class="rounded-2xl bg-obsidian/90 border border-gold/20 p-3">
+              <div class="text-[10px] text-muted">${t.spec_king}</div>
+              <div class="font-semibold text-ivory mt-0.5">${loc.king}</div>
+            </div>
+            <div class="rounded-2xl bg-obsidian/90 border border-gold/20 p-3">
+              <div class="text-[10px] text-muted">${t.spec_material}</div>
+              <div class="font-semibold text-ivory mt-0.5">${loc.material}</div>
+            </div>
+            <div class="rounded-2xl bg-obsidian/90 border border-gold/20 p-3">
+              <div class="text-[10px] text-muted">${t.spec_packaging}</div>
+              <div class="font-semibold text-ivory mt-0.5">${loc.packaging}</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal Actions -->
+        <div class="mt-6 space-y-2.5">
+          ${
+            product.status === 'sold_out'
+              ? `<button disabled class="w-full py-3.5 rounded-full bg-zinc-800 text-zinc-400 text-xs font-semibold cursor-not-allowed">${t.modal_sold_out}</button>`
+              : `<button onclick="addToBag('${product.id}')" class="w-full py-3.5 rounded-full btn-gold text-xs font-semibold cursor-pointer">${t.modal_add_bag}</button>`
+          }
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <button onclick="orderProductDirect('${product.id}', 'instagram')" class="py-3 rounded-full border border-gold/45 bg-obsidian hover:bg-cardHover text-ivory text-xs font-semibold transition-colors cursor-pointer">
+              ${t.modal_ig}
+            </button>
+            <button onclick="orderProductDirect('${product.id}', 'tiktok')" class="py-3 rounded-full border border-gold/45 bg-obsidian hover:bg-cardHover text-ivory text-xs font-semibold transition-colors cursor-pointer">
+              ${t.modal_tt}
+            </button>
+          </div>
+        </div>
+      `;
+
+      const stage = document.getElementById('modal-media-stage');
+      if (stage) {
+        stage.ontouchstart = (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+        };
+        stage.ontouchend = (e) => {
+          const dx = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(dx) > 40) {
+            if (dx > 0) prevModalMedia();
+            else nextModalMedia();
+          }
+        };
+      }
+    }
+
+    /* ==================== ORDER BAG & ONLINE CHECKOUT ==================== */
+    function addToBag(productId) {
+      const product = PRODUCTS.find((p) => p.id === productId);
+      if (!product || product.status === 'sold_out') return;
+      const existing = bag.find((item) => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        bag.push({ id: productId, qty: 1 });
+      }
+      renderBag();
+      showToast(I18N[currentLang].toast_added);
+    }
+
+    function openBag() {
+      renderBag();
+      const drawer = document.getElementById('bag-drawer');
+      drawer.classList.remove('hidden');
+      drawer.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBag() {
+      const drawer = document.getElementById('bag-drawer');
+      drawer.classList.add('hidden');
+      drawer.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function updateBagQty(productId, delta) {
+      const item = bag.find((i) => i.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        bag = bag.filter((i) => i.id !== productId);
+      }
+      renderBag();
+    }
+
+    function removeFromBag(productId) {
+      bag = bag.filter((i) => i.id !== productId);
+      renderBag();
+    }
+
+    function renderBag() {
+      const countEl = document.getElementById('bag-count');
+      const itemsEl = document.getElementById('bag-items');
+      const totalEl = document.getElementById('bag-total');
+      const t = I18N[currentLang];
+
+      const totalQty = bag.reduce((sum, i) => sum + i.qty, 0);
+      if (countEl) countEl.textContent = totalQty;
+
+      if (!itemsEl || !totalEl) return;
+
+      if (bag.length === 0) {
+        totalEl.textContent = '$0';
+        itemsEl.innerHTML = `
+          <div class="py-10 text-center">
+            <p class="text-sm text-muted mb-4">${t.bag_empty}</p>
+            <button onclick="closeBag(); goToSection(null, 'shop');" class="px-5 py-2.5 rounded-full border border-gold/45 text-xs font-semibold text-goldLight hover:border-gold cursor-pointer">
+              ${t.bag_browse}
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      let total = 0;
+      itemsEl.innerHTML = bag
+        .map((item) => {
+          const product = PRODUCTS.find((p) => p.id === item.id);
+          if (!product) return '';
+          const loc = product[currentLang] || product.en;
+          const lineTotal = product.price * item.qty;
+          total += lineTotal;
+          return `
+            <div class="rounded-2xl bg-obsidian/90 border border-gold/20 p-3.5 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <div class="font-serif text-sm font-bold text-ivory truncate">${loc.name}</div>
+                <div class="text-xs text-gold mt-0.5">$${product.price} × ${item.qty} = $${lineTotal}</div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button onclick="updateBagQty('${product.id}', -1)" class="w-7 h-7 rounded-full border border-gold/30 text-ivory hover:border-gold cursor-pointer">−</button>
+                <span class="w-6 text-center text-xs font-semibold">${item.qty}</span>
+                <button onclick="updateBagQty('${product.id}', 1)" class="w-7 h-7 rounded-full border border-gold/30 text-ivory hover:border-gold cursor-pointer">+</button>
+                <button onclick="removeFromBag('${product.id}')" class="ml-1 text-muted hover:text-red-400 text-xs px-1 cursor-pointer" aria-label="Remove">✕</button>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      totalEl.textContent = `$${total}`;
+    }
+
+    async function placeOnlineOrder() {
+      const t = I18N[currentLang];
+      if (bag.length === 0) {
+        showToast(t.toast_bag_empty);
+        return;
+      }
+      if (!isGoogleSignedIn(currentUser)) {
+        showToast(t.toast_login_required);
+        handleGoogleSignIn();
+        return;
+      }
+      if (!db) {
+        showToast('Connect your Firebase config in APP_CONFIG to save online orders.');
+        return;
+      }
+
+      const items = bag
+        .map((i) => {
+          const p = PRODUCTS.find((prod) => prod.id === i.id);
+          if (!p) return null;
+          return {
+            productId: p.id,
+            name: p.en.name,
+            price: p.price,
+            qty: i.qty,
+          };
+        })
+        .filter(Boolean);
+
+      const totalPrice = items.reduce((sum, i) => sum + i.price * i.qty, 0);
+
+      try {
+        await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'orders'), {
+          customerUid: currentUser.uid,
+          customerEmail: currentUser.email,
+          customerName: currentUser.displayName || currentUser.email,
+          items,
+          productSummary: items.map((i) => `${i.name} (x${i.qty})`).join(', '),
+          totalPrice,
+          status: 'Pending',
+          createdAt: new Date().toISOString(),
+        });
+        bag = [];
+        renderBag();
+        closeBag();
+        showToast(t.toast_order_placed);
+        navigateTo('/my-orders');
+      } catch (err) {
+        console.error('Place order error:', err);
+        showToast('Could not save order. Check Firestore Rules.');
+      }
+    }
+
+    function orderProductDirect(productId, platform) {
+      const product = PRODUCTS.find((p) => p.id === productId);
+      if (!product) return;
+      const loc = product[currentLang] || product.en;
+      const msg =
+        currentLang === 'kh'
+          ? `សួស្តី ${STORE_PROFILE.name}! ខ្ញុំចង់កម្ម៉ង់៖\n• ${loc.name} ($${product.price})\n• ទំហំ៖ ${loc.size}\nតើមានក្នុងស្តុកទេ?`
+          : `Hi ${STORE_PROFILE.name}! I would like to order:\n• ${loc.name} ($${product.price})\n• Size: ${loc.size}\nIs this available?`;
+
+      copyTextSafe(msg);
+      const url = platform === 'tiktok' ? STORE_PROFILE.tiktokUrl : STORE_PROFILE.instagramUrl;
+      showToast(platform === 'tiktok' ? I18N[currentLang].toast_copied_tt : I18N[currentLang].toast_copied_ig);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function checkoutBag(platform) {
+      const t = I18N[currentLang];
+      if (bag.length === 0) {
+        showToast(t.toast_bag_empty);
+        return;
+      }
+      let total = 0;
+      const lines = bag
+        .map((item) => {
+          const p = PRODUCTS.find((prod) => prod.id === item.id);
+          if (!p) return '';
+          const loc = p[currentLang] || p.en;
+          total += p.price * item.qty;
+          return `• ${loc.name} × ${item.qty} ($${p.price * item.qty})`;
+        })
+        .filter(Boolean);
+
+      const msg =
+        currentLang === 'kh'
+          ? `សួស្តី ${STORE_PROFILE.name}! នេះជាការកម្ម៉ង់របស់ខ្ញុំ៖\n${lines.join('\n')}\nសរុបប៉ាន់ស្មាន៖ $${total}`
+          : `Hi ${STORE_PROFILE.name}! Here is my order:\n${lines.join('\n')}\nEstimated Total: $${total}`;
+
+      copyTextSafe(msg);
+      const url = platform === 'tiktok' ? STORE_PROFILE.tiktokUrl : STORE_PROFILE.instagramUrl;
+      showToast(platform === 'tiktok' ? t.toast_copied_tt : t.toast_copied_ig);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    /* ==================== CUSTOM PRE-ORDER BUILDER ==================== */
+    function getCustomOrderText() {
+      const mat = document.getElementById('custom-material')?.value || '';
+      const size = document.getElementById('custom-size')?.value || '';
+      const pack = document.getElementById('custom-packaging')?.value || '';
+      const notes = document.getElementById('custom-notes')?.value.trim() || '';
+
+      if (currentLang === 'kh') {
+        return `សួស្តី ${STORE_PROFILE.name}! ខ្ញុំចង់សួរតម្លៃកម្ម៉ង់ក្តារអុកពិសេស៖\n• ប្រភេទ៖ ${mat}\n• ទំហំ៖ ${size}\n• ការវេចខ្ចប់៖ ${pack}${notes ? `\n• កំណត់ចំណាំ៖ ${notes}` : ''}`;
+      }
+      return `Hi ${STORE_PROFILE.name}! I'd like a Custom Pre-Order quote:\n• Material: ${mat}\n• Size: ${size}\n• Packaging: ${pack}${notes ? `\n• Notes: ${notes}` : ''}`;
+    }
+
+    function updateCustomPreview() {
+      const preview = document.getElementById('custom-preview-text');
+      if (preview) preview.textContent = getCustomOrderText();
+    }
+
+    function sendCustomOrder(platform) {
+      copyTextSafe(getCustomOrderText());
+      const url = platform === 'tiktok' ? STORE_PROFILE.tiktokUrl : STORE_PROFILE.instagramUrl;
+      showToast(platform === 'tiktok' ? I18N[currentLang].toast_copied_tt : I18N[currentLang].toast_copied_ig);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function copyStoreHandle() {
+      copyTextSafe(STORE_PROFILE.handle || '@modern_furniture888');
+      showToast(I18N[currentLang].toast_handle_copied);
+    }
+
+    /* ==================== CUSTOMER MY ORDERS VIEW ==================== */
+    function renderMyOrders() {
+      const emailEl = document.getElementById('my-orders-email');
+      const listEl = document.getElementById('my-orders-list');
+      const t = I18N[currentLang];
+      if (!listEl || !currentUser) return;
+
+      if (emailEl) emailEl.textContent = currentUser.email || '';
+
+      const myOrders = ALL_ORDERS
+        .filter((o) => o.customerUid === currentUser.uid || o.customerEmail === currentUser.email)
+        .sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+
+      if (myOrders.length === 0) {
+        listEl.innerHTML = `
+          <div class="glass-card rounded-3xl p-10 text-center">
+            <p class="text-sm text-muted mb-4">${t.orders_empty}</p>
+            <button onclick="navigateTo('/')" class="px-6 py-2.5 rounded-full btn-gold text-xs font-semibold cursor-pointer">${t.bag_browse}</button>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = myOrders
+        .map((order) => {
+          const dateStr = order.createdAt ? new Date(order.createdAt).toLocaleString() : '';
+          return `
+            <div class="glass-card rounded-3xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1">
+                  <span class="px-2.5 py-0.5 rounded-full bg-gold/15 border border-gold/40 text-goldLight text-[10px] font-semibold uppercase">${order.status || 'Pending'}</span>
+                  <span class="text-[11px] text-muted">${dateStr}</span>
+                </div>
+                <div class="font-serif text-base font-bold text-ivory">${order.productSummary || 'Chess Set Order'}</div>
+              </div>
+              <div class="font-serif text-2xl font-bold text-gold shrink-0">$${order.totalPrice || 0}</div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    /* ==================== ADMIN DASHBOARD (/admin) ==================== */
+    function switchAdminTab(tab) {
+      const tabs = ['profile', 'orders', 'products', 'rules'];
+      tabs.forEach((key) => {
+        const btn = document.getElementById(`admin-tab-${key}`);
+        const panel = document.getElementById(`admin-panel-${key}`);
+        if (!btn || !panel) return;
+        if (key === tab) {
+          btn.className = 'px-5 py-2.5 rounded-full text-xs font-semibold btn-gold cursor-pointer';
+          panel.classList.remove('hidden');
+        } else {
+          btn.className = 'px-5 py-2.5 rounded-full text-xs font-semibold bg-card border border-gold/30 text-ivory hover:border-gold cursor-pointer';
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    function renderAdminDashboard() {
+      const emailEl = document.getElementById('admin-user-email');
+      if (emailEl && currentUser) emailEl.textContent = `Signed in as Admin: ${currentUser.email}`;
+
+      // Stats
+      const statsEl = document.getElementById('admin-stats');
+      if (statsEl) {
+        const totalRevenue = ALL_ORDERS.reduce((sum, o) => sum + Number(o.totalPrice || 0), 0);
+        const pendingCount = ALL_ORDERS.filter((o) => (o.status || 'Pending') === 'Pending').length;
+        statsEl.innerHTML = `
+          <div class="glass-card rounded-2xl p-4">
+            <div class="text-[11px] text-muted uppercase">Total Orders</div>
+            <div class="font-serif text-2xl font-bold text-ivory mt-1">${ALL_ORDERS.length}</div>
+          </div>
+          <div class="glass-card rounded-2xl p-4">
+            <div class="text-[11px] text-muted uppercase">Pending Orders</div>
+            <div class="font-serif text-2xl font-bold text-goldLight mt-1">${pendingCount}</div>
+          </div>
+          <div class="glass-card rounded-2xl p-4">
+            <div class="text-[11px] text-muted uppercase">Total Revenue</div>
+            <div class="font-serif text-2xl font-bold text-gold mt-1">$${totalRevenue}</div>
+          </div>
+          <div class="glass-card rounded-2xl p-4">
+            <div class="text-[11px] text-muted uppercase">Catalog Sets</div>
+            <div class="font-serif text-2xl font-bold text-ivory mt-1">${PRODUCTS.length}</div>
+          </div>
+        `;
+      }
+
+      // Fill Store Profile Form
+      const logoInput = document.getElementById('profile-logo-url');
+      if (logoInput) logoInput.value = STORE_PROFILE.logoUrl || '';
+      const nameInput = document.getElementById('profile-name');
+      if (nameInput) nameInput.value = STORE_PROFILE.name || '';
+      const handleInput = document.getElementById('profile-handle');
+      if (handleInput) handleInput.value = STORE_PROFILE.handle || '';
+      const descEnInput = document.getElementById('profile-desc-en');
+      if (descEnInput) descEnInput.value = STORE_PROFILE.descEn || '';
+      const descKhInput = document.getElementById('profile-desc-kh');
+      if (descKhInput) descKhInput.value = STORE_PROFILE.descKh || '';
+      const igInput = document.getElementById('profile-ig-url');
+      if (igInput) igInput.value = STORE_PROFILE.instagramUrl || '';
+      const ttInput = document.getElementById('profile-tt-url');
+      if (ttInput) ttInput.value = STORE_PROFILE.tiktokUrl || '';
+      updateAdminLogoPreview();
+
+      // Render Orders Table
+      const ordersContainer = document.getElementById('admin-orders-container');
+      if (ordersContainer) {
+        const sorted = [...ALL_ORDERS].sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+        if (sorted.length === 0) {
+          ordersContainer.innerHTML = `<p class="text-xs text-muted py-6 text-center">No customer orders yet.</p>`;
+        } else {
+          const statuses = ['Pending', 'Confirmed', 'Shipping', 'Completed', 'Cancelled'];
+          ordersContainer.innerHTML = `
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="border-b border-gold/20 text-gold uppercase text-[10px]">
+                  <th class="py-3 pr-4">Customer</th>
+                  <th class="py-3 pr-4">Products</th>
+                  <th class="py-3 pr-4">Price</th>
+                  <th class="py-3 pr-4">Date</th>
+                  <th class="py-3 pr-4">Status</th>
+                  <th class="py-3 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/10">
+                ${sorted
+                  .map(
+                    (o) => `
+                  <tr>
+                    <td class="py-3 pr-4 text-ivory font-medium">${o.customerEmail || '-'}</td>
+                    <td class="py-3 pr-4 text-muted max-w-xs">${o.productSummary || '-'}</td>
+                    <td class="py-3 pr-4 font-serif text-gold font-bold">$${o.totalPrice || 0}</td>
+                    <td class="py-3 pr-4 text-muted whitespace-nowrap">${o.createdAt ? new Date(o.createdAt).toLocaleDateString() : '-'}</td>
+                    <td class="py-3 pr-4">
+                      <select onchange="updateOrderStatus('${o.id}', this.value)" class="rounded-lg bg-obsidian border border-gold/30 px-2.5 py-1.5 text-ivory text-xs">
+                        ${statuses.map((s) => `<option value="${s}" ${o.status === s ? 'selected' : ''}>${s}</option>`).join('')}
+                      </select>
+                    </td>
+                    <td class="py-3 text-right">
+                      <button onclick="confirmDeleteOrder('${o.id}')" class="px-3 py-1 rounded-full bg-red-950/70 border border-red-500/40 text-red-200 hover:bg-red-900 text-[11px] cursor-pointer">
+                        Delete
+                      </button>
+                    </td>
+                  </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          `;
+        }
+      }
+
+      // Render Products List
+      const prodList = document.getElementById('admin-products-list');
+      if (prodList) {
+        prodList.innerHTML = PRODUCTS.map(
+          (p) => `
+            <div class="rounded-2xl bg-obsidian/85 border border-gold/25 p-4 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 mb-1">
+                  ${getStatusBadge(p.status)}
+                  <span class="font-serif text-gold font-bold">$${p.price}</span>
+                </div>
+                <div class="font-serif text-sm font-bold text-ivory truncate">${p.en.name}</div>
+                <div class="text-[11px] text-muted truncate">${p.en.size} • ${p.en.material}</div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button onclick="openProductForm('${p.id}')" class="px-3 py-1.5 rounded-full border border-gold/40 text-goldLight text-[11px] font-semibold hover:border-gold cursor-pointer">Edit</button>
+                <button onclick="confirmDeleteProduct('${p.id}')" class="px-3 py-1.5 rounded-full bg-red-950/70 border border-red-500/40 text-red-200 text-[11px] font-semibold hover:bg-red-900 cursor-pointer">Delete</button>
+              </div>
+            </div>
+          `
+        ).join('');
+      }
+
+      // Render Security Rules
+      const rulesEl = document.getElementById('firestore-rules-code');
+      if (rulesEl) rulesEl.textContent = getFirestoreRulesText();
+    }
+
+    function updateAdminLogoPreview() {
+      const preview = document.getElementById('admin-logo-preview');
+      const url = document.getElementById('profile-logo-url')?.value.trim() || '';
+      if (!preview) return;
+      preview.innerHTML = url
+        ? `<img src="${url}" alt="Logo Preview" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = window.getDefaultLogoSvg()" />`
+        : getDefaultLogoSvg();
+    }
+
+    function clearStoreLogoUrl() {
+      const input = document.getElementById('profile-logo-url');
+      if (input) input.value = '';
+      updateAdminLogoPreview();
+    }
+
+    async function saveStoreProfile(event) {
+      event.preventDefault();
+      if (!isAdminUser(currentUser)) return;
+      const updated = {
+        logoUrl: document.getElementById('profile-logo-url').value.trim(),
+        name: document.getElementById('profile-name').value.trim() || 'Modern Furniture',
+        handle: document.getElementById('profile-handle').value.trim() || '@modern_furniture888',
+        descEn: document.getElementById('profile-desc-en').value.trim(),
+        descKh: document.getElementById('profile-desc-kh').value.trim(),
+        instagramUrl: document.getElementById('profile-ig-url').value.trim() || APP_CONFIG.STORE.instagramUrl,
+        tiktokUrl: document.getElementById('profile-tt-url').value.trim() || APP_CONFIG.STORE.tiktokUrl,
+      };
+      STORE_PROFILE = { ...STORE_PROFILE, ...updated };
+      applyStoreProfile();
+
+      if (db) {
+        try {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'store_profile'), updated, { merge: true });
+          showToast('Store profile saved to Firestore!');
+        } catch (err) {
+          console.error('Save profile error:', err);
+          showToast('Updated locally. Check Firestore rules to save online.');
+        }
+      } else {
+        showToast('Store profile updated!');
+      }
+    }
+
+    async function updateOrderStatus(orderId, newStatus) {
+      if (!isAdminUser(currentUser) || !db) return;
+      try {
+        await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'orders', orderId), { status: newStatus });
+        showToast(`Order status updated to ${newStatus}`);
+      } catch (err) {
+        console.error('Status update error:', err);
+        showToast('Failed to update status.');
+      }
+    }
+
+    function openProductForm(productId = '') {
+      const wrap = document.getElementById('admin-product-form-wrap');
+      const title = document.getElementById('admin-product-form-title');
+      const form = document.getElementById('admin-product-form');
+      if (!wrap || !form) return;
+
+      form.reset();
+      document.getElementById('prod-edit-id').value = productId;
+
+      if (productId) {
+        const p = PRODUCTS.find((item) => item.id === productId);
+        if (p) {
+          title.textContent = `Edit Product: ${p.en.name}`;
+          document.getElementById('prod-name-en').value = p.en.name || '';
+          document.getElementById('prod-name-kh').value = p.kh?.name || '';
+          document.getElementById('prod-price').value = p.price || 0;
+          document.getElementById('prod-status').value = p.status || 'in_stock';
+          document.getElementById('prod-size').value = p.en.size || '';
+          document.getElementById('prod-king').value = p.en.king || '';
+          document.getElementById('prod-material').value = p.en.material || '';
+          document.getElementById('prod-packaging').value = p.en.packaging || '';
+          document.getElementById('prod-image-url').value = p.imageUrl || '';
+          document.getElementById('prod-video-url').value = (p.media && p.media[3]?.url) || '';
+          document.getElementById('prod-summary-en').value = p.en.summary || '';
+          document.getElementById('prod-desc-en').value = p.en.desc || '';
+        }
+      } else {
+        title.textContent = 'Add New Product';
+      }
+
+      wrap.classList.remove('hidden');
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function closeProductForm() {
+      const wrap = document.getElementById('admin-product-form-wrap');
+      if (wrap) wrap.classList.add('hidden');
+    }
+
+    async function saveProductForm(event) {
+      event.preventDefault();
+      if (!isAdminUser(currentUser)) return;
+
+      const editId = document.getElementById('prod-edit-id').value.trim();
+      const id = editId || `set-${Date.now()}`;
+      const nameEn = document.getElementById('prod-name-en').value.trim();
+      const nameKh = document.getElementById('prod-name-kh').value.trim() || nameEn;
+      const price = Number(document.getElementById('prod-price').value) || 0;
+      const status = document.getElementById('prod-status').value;
+      const size = document.getElementById('prod-size').value.trim() || '35 × 35 × 5 cm';
+      const king = document.getElementById('prod-king').value.trim() || '7.5 cm';
+      const material = document.getElementById('prod-material').value.trim() || 'Handcrafted Wood';
+      const packaging = document.getElementById('prod-packaging').value.trim() || 'Luxury Gift Box';
+      const imageUrl = document.getElementById('prod-image-url').value.trim();
+      const videoUrl = document.getElementById('prod-video-url').value.trim();
+      const summaryEn = document.getElementById('prod-summary-en').value.trim() || `${material} chess set with ${packaging}.`;
+      const descEn = document.getElementById('prod-desc-en').value.trim() || summaryEn;
+
+      const existing = PRODUCTS.find((p) => p.id === id);
+      const productDoc = {
+        id,
+        status,
+        price,
+        imageUrl,
+        palette: existing?.palette || { bg: '#21161A', frame: '#4E2F1B', light: '#EFE3CB', dark: '#5E3921', accent: '#C9A84C' },
+        media: [
+          { type: 'image', preset: 'board', url: imageUrl, labelKey: 'media_main' },
+          { type: 'image', preset: 'pieces', url: '', labelKey: 'media_pieces' },
+          { type: 'image', preset: 'box', url: '', labelKey: 'media_box' },
+          { type: 'video', preset: 'video', url: videoUrl, labelKey: 'media_video' },
+        ],
+        en: { name: nameEn, summary: summaryEn, desc: descEn, size, king, material, packaging },
+        kh: { name: nameKh, summary: existing?.kh?.summary || summaryEn, desc: existing?.kh?.desc || descEn, size, king, material, packaging },
+      };
+
+      if (db) {
+        try {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', id), productDoc);
+          showToast(editId ? 'Product updated!' : 'New product added!');
+          closeProductForm();
+        } catch (err) {
+          console.error('Save product error:', err);
+          showToast('Failed to save product. Check Firestore Rules.');
+        }
+      } else {
+        const idx = PRODUCTS.findIndex((p) => p.id === id);
+        if (idx >= 0) PRODUCTS[idx] = productDoc;
+        else PRODUCTS.unshift(productDoc);
+        renderFilterTabs();
+        renderProducts();
+        renderAdminDashboard();
+        closeProductForm();
+        showToast('Product saved locally.');
+      }
+    }
+
+    async function seedDefaultProducts() {
+      if (!isAdminUser(currentUser) || !db) {
+        showToast('Connect Firebase to seed products.');
+        return;
+      }
+      try {
+        for (const p of DEFAULT_PRODUCTS) {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', p.id), p);
+        }
+        showToast('Seeded all 6 default chess sets to Firestore!');
+      } catch (err) {
+        console.error('Seed error:', err);
+        showToast('Seed failed. Check Firestore Rules.');
+      }
+    }
+
+    /* ==================== CUSTOM CONFIRM MODAL (NO alert/confirm) ==================== */
+    function openConfirmModal(title, message, onConfirm) {
+      document.getElementById('confirm-modal-title').textContent = title;
+      document.getElementById('confirm-modal-message').textContent = message;
+      pendingConfirmFn = onConfirm;
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeConfirmModal() {
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      pendingConfirmFn = null;
+    }
+
+    async function confirmModalAction() {
+      const fn = pendingConfirmFn;
+      closeConfirmModal();
+      if (typeof fn === 'function') await fn();
+    }
+
+    function confirmDeleteOrder(orderId) {
+      openConfirmModal('Delete Order', 'Are you sure you want to permanently delete this customer order?', async () => {
+        if (!db) return;
+        try {
+          await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'orders', orderId));
+          showToast('Order deleted.');
+        } catch (err) {
+          showToast('Failed to delete order.');
+        }
+      });
+    }
+
+    function confirmDeleteProduct(productId) {
+      openConfirmModal('Delete Product', 'Are you sure you want to remove this chess set from the catalog?', async () => {
+        if (db) {
+          try {
+            await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', productId));
+            showToast('Product deleted.');
+          } catch (err) {
+            showToast('Failed to delete product.');
+          }
+        } else {
+          PRODUCTS = PRODUCTS.filter((p) => p.id !== productId);
+          renderFilterTabs();
+          renderProducts();
+          renderAdminDashboard();
+          showToast('Product deleted.');
+        }
+      });
+    }
+
+    /* ==================== FIRESTORE SECURITY RULES GENERATOR ==================== */
+    function getFirestoreRulesText() {
+      const adminList = APP_CONFIG.ADMIN_EMAILS.map((e) => `'${e.toLowerCase().trim()}'`).join(', ');
+      return `rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.email.lower() in [${adminList}];
+    }
+
+    match /artifacts/{appId}/public/data/products/{productId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /artifacts/{appId}/public/data/settings/{settingId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /artifacts/{appId}/public/data/orders/{orderId} {
+      allow create: if isSignedIn()
+        && request.resource.data.customerUid == request.auth.uid
+        && request.resource.data.customerEmail == request.auth.token.email;
+      allow read: if isAdmin() || (isSignedIn() && resource.data.customerUid == request.auth.uid);
+      allow update, delete: if isAdmin();
+    }
+  }
+}`;
+    }
+
+    function copySecurityRules() {
+      copyTextSafe(getFirestoreRulesText());
+      showToast('Firebase Security Rules copied!');
+    }
+
+    /* ==================== FIREBASE INITIALIZATION & LISTENERS ==================== */
+    function subscribeOrdersForCurrentUser() {
+      if (unsubOrders) {
+        unsubOrders();
+        unsubOrders = null;
+      }
+      if (!db || !isGoogleSignedIn(currentUser)) {
+        ALL_ORDERS = [];
+        if (currentRoute === '/my-orders') renderMyOrders();
+        return;
+      }
+
+      const ordersCol = collection(db, 'artifacts', appId, 'public', 'data', 'orders');
+      const q = isAdminUser(currentUser)
+        ? ordersCol
+        : query(ordersCol, where('customerUid', '==', currentUser.uid));
+
+      unsubOrders = onSnapshot(
+        q,
+        (snap) => {
+          ALL_ORDERS = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+          if (currentRoute === '/my-orders') renderMyOrders();
+          if (currentRoute === '/admin') renderAdminDashboard();
+        },
+        (err) => {
+          console.warn('Orders listener:', err.message);
+        }
+      );
+    }
+
+    async function initFirebase() {
+      if (!firebaseConfig || !firebaseConfig.apiKey || firebaseConfig.apiKey === 'YOUR_FIREBASE_API_KEY') {
+        return;
+      }
+      try {
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        getRedirectResult(auth).catch(() => {});
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token).catch(() => {});
+        } else {
+          await signInAnonymously(auth).catch(() => {});
+        }
+
+        // Listen to Products
+        unsubProducts = onSnapshot(
+          collection(db, 'artifacts', appId, 'public', 'data', 'products'),
+          (snap) => {
+            if (!snap.empty) {
+              PRODUCTS = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+              renderFilterTabs();
+              renderProducts();
+              if (currentRoute === '/admin') renderAdminDashboard();
+            }
+          },
+          () => {}
+        );
+
+        // Listen to Store Profile
+        unsubSettings = onSnapshot(
+          doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'store_profile'),
+          (snap) => {
+            if (snap.exists()) {
+              STORE_PROFILE = { ...STORE_PROFILE, ...snap.data() };
+              applyStoreProfile();
+              if (currentRoute === '/admin') renderAdminDashboard();
+            }
+          },
+          () => {}
+        );
+
+        onAuthStateChanged(auth, (user) => {
+          currentUser = user;
+          renderAuthControls();
+          subscribeOrdersForCurrentUser();
+          const requested = getRequestedRoute();
+          if (requested === '/admin') {
+            if (isAdminUser(user)) {
+              currentRoute = '/admin';
+              renderActiveRoute();
+            } else if (user && !user.isAnonymous) {
+              showToast(I18N[currentLang].toast_access_denied);
+              navigateTo('/');
+            }
+          } else if (currentRoute === '/my-orders') {
+            renderActiveRoute();
+          }
+        });
+      } catch (err) {
+        console.warn('Firebase init skipped:', err.message);
+      }
+    }
+
+    /* ==================== EXPOSE HANDLERS TO WINDOW ==================== */
+    Object.assign(window, {
+      getDefaultLogoSvg,
+      goToSection,
+      navigateTo,
+      toggleLanguage,
+      toggleMobileMenu,
+      closeMobileMenu,
+      setFilter,
+      openModal,
+      closeModal,
+      setModalMedia,
+      prevModalMedia,
+      nextModalMedia,
+      toggleVideoPlay,
+      addToBag,
+      openBag,
+      closeBag,
+      updateBagQty,
+      removeFromBag,
+      placeOnlineOrder,
+      checkoutBag,
+      orderProductDirect,
+      updateCustomPreview,
+      sendCustomOrder,
+      copyStoreHandle,
+      handleGoogleSignIn,
+      handleSignOut,
+      switchAdminTab,
+      updateAdminLogoPreview,
+      clearStoreLogoUrl,
+      saveStoreProfile,
+      updateOrderStatus,
+      openProductForm,
+      closeProductForm,
+      saveProductForm,
+      seedDefaultProducts,
+      confirmDeleteOrder,
+      confirmDeleteProduct,
+      closeConfirmModal,
+      confirmModalAction,
+      copySecurityRules,
+    });
+
+    /* ==================== GLOBAL EVENTS & STARTUP ==================== */
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+        closeBag();
+        closeConfirmModal();
+      } else if (activeModalId && e.key === 'ArrowLeft') {
+        prevModalMedia();
+      } else if (activeModalId && e.key === 'ArrowRight') {
+        nextModalMedia();
+      }
+    });
+
+    window.addEventListener('popstate', () => {
+      currentRoute = getRequestedRoute();
+      renderActiveRoute();
+    });
+
+    window.addEventListener('hashchange', () => {
+      currentRoute = getRequestedRoute();
+      renderActiveRoute();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      currentRoute = getRequestedRoute();
+      applyLanguage();
+      renderActiveRoute();
+      initFirebase();
+    });
+  </script>
+</body>
+</html>
